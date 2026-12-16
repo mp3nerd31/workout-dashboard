@@ -1,0 +1,4713 @@
+{
+  "entries": [
+    {
+      "date": "2026-09-28",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Magic Spoon Cocoa x2 + Horizon milk x2",
+          "calories": 600,
+          "protein_g": 42,
+          "carbs_g": 40,
+          "fat_g": 30,
+          "estimated": true
+        },
+        {
+          "name": "Fairlife Core Power",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false
+        },
+        {
+          "name": "Chipotle bowl, no tortilla",
+          "calories": 820,
+          "protein_g": 73,
+          "carbs_g": 44,
+          "fat_g": 42,
+          "estimated": true
+        },
+        {
+          "name": "Gatorade ~1/4 bottle",
+          "calories": 48,
+          "protein_g": 0,
+          "carbs_g": 13,
+          "fat_g": 0,
+          "estimated": true
+        },
+        {
+          "name": "Oikos Triple Zero x2",
+          "calories": 180,
+          "protein_g": 30,
+          "carbs_g": 12,
+          "fat_g": 0,
+          "estimated": false
+        }
+      ],
+      "totals": {
+        "calories": 1878,
+        "protein_g": 187,
+        "carbs_g": 118,
+        "fat_g": 75.5
+      },
+      "vs_target": {
+        "calories": -122,
+        "protein_g": -13,
+        "carbs_g": -62,
+        "fat_g": 25.5
+      },
+      "score": 8.7,
+      "grade": "B+",
+      "burn": {
+        "steps": 10940,
+        "steps_source": "healthkit-synced (complete 48/48)",
+        "exercise_min": 115,
+        "active_kcal": 1056,
+        "basal_kcal": 2255,
+        "total_kcal": 3311,
+        "projected": false,
+        "estimated": false,
+        "burn_note": "Finalized 2026-10-02 from complete HealthKit sync (48/48 intervals), replacing the same-day estimate."
+      },
+      "deficit_kcal": 1433,
+      "notes": "Walk confirmed 23:30. Fat overshoot from Chipotle guac + cheese. 187g protein on a work day.",
+      "deficit_pct_bw_per_week": 1.08,
+      "deficit_verdict": "aggressive \u2014 at the ceiling for muscle retention at 22.4% BF; do not deepen",
+      "coaching_notes": "2026-09-28: deficit ceiling ~1%/BW/week. Added cardio must be eaten back ~half to hold net ~1000-1200. Watch: 2.5+ lb/wk for 2 weeks + stalling lifts = pull back, not push harder."
+    },
+    {
+      "date": "2026-09-29",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Magic Spoon Cocoa x2 + Horizon milk x2",
+          "time": "11:05",
+          "calories": 540,
+          "protein_g": 42,
+          "carbs_g": 56,
+          "fat_g": 24,
+          "estimated": false,
+          "note": "EXACT from label photos 2026-09-30: Magic Spoon Cocoa 140/13P/15C/7F per cup \u00d72 + Horizon reduced-fat milk 130/8P/13C/5F per cup \u00d72."
+        },
+        {
+          "name": "Chipotle bowl (T1 standard order)",
+          "time": "~14:00",
+          "calories": 865,
+          "protein_g": 75,
+          "carbs_g": 51.5,
+          "fat_g": 44.5,
+          "estimated": false,
+          "note": "EXACT values per his 2026-09-30 spec: Double Chicken, Light Brown Rice [~50%], Fajita Veggies, Light Cheese [~50%], Guac, Roasted Chili-Corn Salsa, Tomatillo-Green Chili Salsa, No Beans. 11g fiber."
+        },
+        {
+          "name": "Flour tortilla (on the side)",
+          "calories": 320,
+          "protein_g": 8,
+          "carbs_g": 50,
+          "fat_g": 9,
+          "estimated": false,
+          "note": "EXACT values per his 2026-09-30 spec. 3g fiber."
+        },
+        {
+          "name": "Oikos Triple Zero x2",
+          "calories": 180,
+          "protein_g": 30,
+          "carbs_g": 16,
+          "fat_g": 0,
+          "estimated": true
+        },
+        {
+          "name": "Gatorade (3/4 bottle)",
+          "calories": 144,
+          "protein_g": 0,
+          "carbs_g": 39,
+          "fat_g": 0,
+          "estimated": true
+        },
+        {
+          "name": "Fairlife Core Power (Elite 42g)",
+          "time": "15:00",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false,
+          "note": "Reported late ~23:26 \u2014 drank at 3pm, forgot to log"
+        }
+      ],
+      "totals": {
+        "calories": 2279,
+        "protein_g": 197,
+        "carbs_g": 221.5,
+        "fat_g": 81.0
+      },
+      "vs_target": {
+        "calories": 279,
+        "protein_g": -3,
+        "carbs_g": 41.5,
+        "fat_g": 31.0
+      },
+      "score": 8.4,
+      "grade": "B",
+      "burn": {
+        "steps": 12280,
+        "steps_source": "healthkit-synced (complete 48/48)",
+        "exercise_min": 99,
+        "active_kcal": 1026,
+        "basal_kcal": 2231,
+        "total_kcal": 3257,
+        "projected": false,
+        "estimated": false,
+        "burn_note": "Finalized 2026-10-02 from complete HealthKit sync (48/48 intervals), replacing the same-day estimate."
+      },
+      "deficit_kcal": 978,
+      "notes": "2026-09-29: planned/eaten split retired \u2014 all reported items logged as consumed (his call). Correct on report if something isn't finished.",
+      "deficit_pct_bw_per_week": 0.77,
+      "deficit_verdict": "Sweet spot \u2014 projected.",
+      "coaching_notes": "",
+      "expenditure_score": 10,
+      "expenditure_grade": "A+",
+      "day_score": 9.6,
+      "day_grade": "A",
+      "deficit_score": 10.0,
+      "deficit_grade": "A+",
+      "day_provisional": false
+    },
+    {
+      "date": "2026-09-30",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Magic Spoon Cocoa x2 + Fairlife 2% milk x2",
+          "time": "11:00",
+          "calories": 520,
+          "protein_g": 52,
+          "carbs_g": 42,
+          "fat_g": 23,
+          "estimated": false,
+          "note": "EXACT from label photos 2026-09-30: Magic Spoon Cocoa 140/13P/15C/7F per cup x2 + Fairlife 2% ultra-filtered 120/13P/6C/4.5F per cup x2 (Horizon substitute). Confirmed plan, reported 2026-09-30 ~1:35 AM."
+        },
+        {
+          "name": "Oikos triple zero x2",
+          "time": "18:00",
+          "calories": 180,
+          "protein_g": 30,
+          "carbs_g": 16,
+          "fat_g": 0,
+          "estimated": false,
+          "note": "Confirmed plan, reported 2026-09-30 ~1:35 AM."
+        },
+        {
+          "name": "Fairlife Core Power Elite Chocolate",
+          "time": "15:00",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false,
+          "note": "EXACT from label photo 2026-09-30: 230/42P/9C/3.5F per 414 mL bottle. Confirmed plan, reported ~1:35 AM."
+        },
+        {
+          "name": "Chipotle bowl (T1, bowl only)",
+          "time": "20:00",
+          "calories": 865,
+          "protein_g": 75,
+          "carbs_g": 51.5,
+          "fat_g": 44.5,
+          "estimated": false,
+          "note": "T1 template EXACT values (his numbers 2026-09-30). No tortilla today."
+        },
+        {
+          "name": "SunChips Whole Grain Cheddar Cheese (1 package)",
+          "time": "19:48",
+          "calories": 210,
+          "protein_g": 3,
+          "carbs_g": 28,
+          "fat_g": 9,
+          "estimated": false,
+          "note": "EXACT from label photo 2026-09-30: 210/3P/28C/9F per package. Eating now to pull the projected deficit back toward the band."
+        },
+        {
+          "name": "Fairlife chocolate milk \u2014 big gulp (~90 ml)",
+          "time": "23:59",
+          "calories": 50,
+          "protein_g": 5,
+          "carbs_g": 7,
+          "fat_g": 2.0,
+          "estimated": true,
+          "note": "Reported 2026-10-01 ~12:20 AM; logged to Sep 30 at 23:59 per his direction. Corrected 12:23 AM: not a full cup \u2014 1/4 to 1/2 cup range, using midpoint ~90 ml. Macros ~."
+        }
+      ],
+      "burn": {
+        "steps": 9827,
+        "steps_source": "iphone-manual",
+        "exercise_min": 96,
+        "active_kcal": 893,
+        "basal_kcal": 2226,
+        "total_kcal": 3119,
+        "projected": true,
+        "estimated": false,
+        "burn_note": "CORRECTED 2026-10-01 ~12:30 AM: the nightly worker applied the daytime typical-day assumption (12,327 steps) at 11:49 PM instead of his actual 9,827-step phone reading \u2014 steps, active and total were all overstated. Steps now his actual phone number. Active/total still PROJECTED from the typical-day average (not re-anchored \u2014 no invented numbers); the in-flight iPhone backfill replaces the whole burn section with measured Apple data when it lands.",
+        "projection_method": "Typical-day assumption (standing 2026-09-30 rule): 7-day HealthKit average 2026-09-24..2026-09-29 (complete active days only, rest/partial excluded) \u2014 basal 2226, active 893 (raw avg 992 less 10% interim phantom-burn discount), steps 12,327, exercise 96 min. PROJECTED \u2014 nightly sync replaces with measured. [12:30 AM correction: steps reset to his actual 9,827 phone reading; prior 12,327 was the un-anchored typical-day assumption.]",
+        "steps_reported": 9827,
+        "steps_reported_at": "11:49 PM",
+        "preliminary": true,
+        "backfill_attempted": "2026-10-01 00:0x CDT - failed, iPhone unreachable (node_live_connection_required)",
+        "synced_server_copy": {
+          "steps": 6320,
+          "exercise_min": 62.0,
+          "active_kcal": 798.3,
+          "basal_kcal": 2008.5,
+          "total_kcal": 2806.8,
+          "intervals": "45/48 - partial, stale",
+          "note": "stale; DO NOT use for burn"
+        }
+      },
+      "totals": {
+        "calories": 2055,
+        "protein_g": 207,
+        "carbs_g": 153.5,
+        "fat_g": 82.0
+      },
+      "vs_target": {
+        "calories": 55,
+        "protein_g": 7,
+        "carbs_g": -26.5,
+        "fat_g": 32.0
+      },
+      "score": 8.8,
+      "grade": "B+",
+      "expenditure_score": 9.9,
+      "expenditure_grade": "A+",
+      "deficit_score": 8.7,
+      "deficit_grade": "B+",
+      "deficit_kcal": 1064,
+      "deficit_pct_bw_per_week": 1.04,
+      "day_score": 8.7,
+      "day_grade": "B+",
+      "day_provisional": false
+    },
+    {
+      "date": "2026-10-01",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Magic Spoon Cocoa x2 + Fairlife 2% milk x2",
+          "time": "11:57",
+          "calories": 520,
+          "protein_g": 52,
+          "carbs_g": 42,
+          "fat_g": 23,
+          "estimated": false,
+          "note": "T2 Fairlife variant per meal-templates.md (his words 2026-10-01: 'spoon cereal and fair life milk')."
+        },
+        {
+          "name": "Fiber One Chocolate Chip bar (1 bar, 40g)",
+          "time": "13:54",
+          "calories": 150,
+          "protein_g": 2,
+          "carbs_g": 30,
+          "fat_g": 4,
+          "fiber_g": 9,
+          "sugar_g": 8,
+          "estimated": false,
+          "note": "EXACT from label photo 2026-10-01 (General Mills)."
+        },
+        {
+          "name": "Chipotle bowl (T1 standard order)",
+          "time": "20:00",
+          "calories": 865,
+          "protein_g": 75,
+          "carbs_g": 51.5,
+          "fat_g": 44.5,
+          "fiber_g": 11,
+          "estimated": false,
+          "note": "Eaten at 8 PM work dinner break \u2014 confirmed by him 11:18 PM. Template-exact values. No tortilla."
+        },
+        {
+          "name": "Fairlife Core Power Elite Chocolate (414 mL)",
+          "time": "15:00",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false,
+          "note": "SHAKE template (his words 2026-10-01: 'add my protein shake to 3 PM, gonna drink it now' at 14:51)."
+        },
+        {
+          "name": "PopCorners White Cheddar (1 package)",
+          "calories": 140,
+          "protein_g": 2,
+          "carbs_g": 19,
+          "fat_g": 6,
+          "estimated": false,
+          "time": "20:09"
+        },
+        {
+          "name": "Wendy's Spicy Chicken Nuggets (10 pc)",
+          "time": "23:54",
+          "calories": 400,
+          "protein_g": 22,
+          "carbs_g": 21,
+          "fat_g": 24,
+          "estimated": true,
+          "note": "His call 11:54 PM post-shift, heavy DOMS/rebuild day after Day 3 legs. Counted maintenance-day choice within the weekly ledger."
+        }
+      ],
+      "note": "Fresh day per his instruction 13:54 \u2014 only these two foods so far; nothing else on repeat. Rule 1 MISSED (breakfast 11:57, window was 10:11-11:11).",
+      "burn": {
+        "steps": 9000,
+        "steps_source": "iphone-manual",
+        "exercise_min": 9,
+        "active_kcal": 425,
+        "basal_kcal": 1926,
+        "total_kcal": 2351,
+        "projected": false,
+        "estimated": true,
+        "burn_note": "CORRECTED 11:40 PM at his correction \u2014 no-workout day. Measured basal 1,926 (HealthKit sync) + active ~425 estimated from his real 9,000 steps and walking only, no gym. Replaces the 3,074 typical-day projection, which assumed 11,699 steps, 94 exercise min and a 2,196 basal \u2014 all wrong for today. Nightly sync finalizes. NIGHTLY 2026-10-02: backfill failed (iPhone offline/unreachable) - burn kept as-is on his manual 9,000 steps; server copy shows 7,702 steps / active 453 / basal 1,956 / exercise 39 min, which conflicts with the manual no-workout correction and is lagged, so it was NOT written over the manual values. No sleep session ending Oct 1 morning is synced. Retry backfill when the iPhone is online; tracker keeps this last good manual data until then.",
+        "projection_method": "Manual correction: measured basal + step-based active estimate for a no-workout day.",
+        "preliminary": true,
+        "backfill_attempted": "2026-10-02 00:00 CDT - failed, iPhone unreachable (node_live_connection_required, device offline)",
+        "synced_server_copy": {
+          "steps": 7702,
+          "exercise_min": 39.0,
+          "active_kcal": 452.9,
+          "basal_kcal": 1955.9,
+          "total_kcal": 2408.8,
+          "intervals": "45/48 - 3 missing (16:30-17:30, 23:00-23:30)",
+          "note": "lagged/conflicts with manual correction; DO NOT use for burn"
+        }
+      },
+      "expenditure_score": 6.6,
+      "expenditure_grade": "D",
+      "deficit_score": null,
+      "deficit_grade": "pending",
+      "deficit_kcal": 46,
+      "deficit_pct_bw_per_week": 0.04,
+      "day_score": 7.5,
+      "day_grade": "C",
+      "day_provisional": true,
+      "steps_reported": 9000,
+      "steps_reported_at": "23:40",
+      "steps_source": "iphone-manual",
+      "totals": {
+        "calories": 2305,
+        "protein_g": 195,
+        "carbs_g": 172.5,
+        "fat_g": 105.0
+      },
+      "vs_target": {
+        "calories": -95,
+        "protein_g": -27,
+        "carbs_g": -28.5,
+        "fat_g": 31.0
+      },
+      "score": 8.5,
+      "grade": "B"
+    },
+    {
+      "date": "2026-10-02",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Oreo cookies x3",
+          "time": "~morning",
+          "calories": 160,
+          "protein_g": 2,
+          "carbs_g": 21,
+          "fat_g": 7,
+          "estimated": true,
+          "note": "Comfort snack, not a meal."
+        },
+        {
+          "name": "Yogurt x1",
+          "time": "18:15",
+          "calories": 90,
+          "protein_g": 15,
+          "carbs_g": 8,
+          "fat_g": 0,
+          "estimated": true,
+          "note": "Brand unconfirmed - assumed Oikos Triple Zero per recent logs; confirm brand."
+        },
+        {
+          "name": "Thai basil chicken + tofu + rice",
+          "time": "18:15",
+          "calories": 1000,
+          "protein_g": 55,
+          "carbs_g": 70,
+          "fat_g": 35,
+          "estimated": true,
+          "note": "Full order finished ~19:56 - photo-confirmed portions: ground chicken + tofu + peppers + rice. Mussaman curry + rice saved for another day - not eaten."
+        },
+        {
+          "name": "Mussaman curry with chicken",
+          "time": "20:04",
+          "calories": 550,
+          "protein_g": 30,
+          "carbs_g": 20,
+          "fat_g": 38,
+          "estimated": true,
+          "note": "Was going to save for another day; eating it now ~20:04. Photo-confirmed: chicken pieces, potato, peanuts in coconut-milk curry, ~1.5 cups."
+        }
+      ],
+      "burn": {
+        "total_kcal": 2351,
+        "steps": 5969,
+        "exercise_min": 0,
+        "projected": false,
+        "correction": "No-gym day 2026-10-02: basal ~1926 (measured 10-01) + active ~425 typical no-gym movement; iPhone offline since ~01:02 so steps unknown. Typical-day projection overridden per his 10-01 rule - same-day reality beats the model. Steps recorded as 0 (unknown - iPhone offline); not a real reading. Manual iPhone report 21:54: 3,383 steps pre-break-walk (authoritative over projection). Manual iPhone report 22:27: 5,969 steps post-break-walk (+2,586 on the 30-min walk). Backfill landed 00:07: synced copy shows 3,698 steps / 427.7 active kcal / 884 basal (partial - basal far below his ~1,926 norm). His live iPhone read 5,969 at 22:27 wins; manual steps stand.",
+        "steps_source": "iphone-manual",
+        "burn_note": "Nightly HealthKit backfill 2026-10-03: iPhone briefly online ~00:04-00:08 CDT, backfill accepted 00:08, but phone dropped at 00:08:37 before completion - no verified sync; server copy left partial and fluctuating (4,560 -> 3,465 -> 1,558 steps across queries). Burn stays the 10-02 no-gym correction (manual iPhone reports: 5,969 steps @ 22:27; basal ~1,926 measured 10-01 + active ~425) - not HealthKit-verified. projected stays False: this is his-report correction, not an assumed typical-day projection. Retry: backfill may still complete if the phone reconnects; otherwise next nightly run. Nightly run 2026-10-04 00:01 CDT: backfill NOT initiated - iPhone unreachable (both paired devices offline, last seen 23:16 CDT). Burn stays the 10-02 his-report correction (manual 5,969 steps @ 22:27, ~2,351 total); HealthKit verification still pending.",
+        "preliminary": true
+      },
+      "note": "Hall-pass day per his call 18:16 - 3 Oreos in the morning, yogurt + Thai basil chicken w/ tofu & rice at work ~18:15. Rule 1 MISSED (window was 10:02-11:02). No gym today (missed 10:00 and 13:00 blocks; FFC closes 9 PM Fridays so post-work session impossible - double session tomorrow AM offered, awaiting his go).",
+      "totals": {
+        "calories": 1800,
+        "protein_g": 102,
+        "carbs_g": 119,
+        "fat_g": 80.0
+      },
+      "vs_target": {
+        "calories": -200,
+        "protein_g": -98,
+        "carbs_g": -21,
+        "fat_g": 12.0
+      },
+      "score": 8.1,
+      "grade": "B-",
+      "expenditure_score": 6.4,
+      "expenditure_grade": "D",
+      "deficit_score": 7.9,
+      "deficit_grade": "C+",
+      "deficit_kcal": 551,
+      "deficit_pct_bw_per_week": 0.54,
+      "day_score": 7.6,
+      "day_grade": "C",
+      "day_provisional": false
+    },
+    {
+      "date": "2026-10-03",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Oikos Triple Zero x2 (original formula)",
+          "time": "12:04",
+          "calories": 180,
+          "protein_g": 30,
+          "carbs_g": 16,
+          "fat_g": 0,
+          "estimated": true,
+          "note": "Original formula per his 2026-10-03 confirmation. Last day on this formula \u2014 switching to Oikos Pro 20g after today (label photo pending). Pre-gym snack."
+        },
+        {
+          "name": "Celsius energy drink x1",
+          "time": "12:04",
+          "calories": 10,
+          "protein_g": 0,
+          "carbs_g": 2,
+          "fat_g": 0,
+          "estimated": true,
+          "note": "~200mg caffeine."
+        },
+        {
+          "name": "Fiber One Chocolate Chip bar (1 bar, 40g)",
+          "time": "12:07",
+          "calories": 150,
+          "protein_g": 2,
+          "carbs_g": 30,
+          "fat_g": 4,
+          "fiber_g": 9,
+          "estimated": false,
+          "note": "From his label photo 2026-10-01."
+        },
+        {
+          "name": "Chipotle T1 bowl",
+          "time": "14:48 + 18:18",
+          "calories": 865,
+          "protein_g": 75,
+          "carbs_g": 51.5,
+          "fat_g": 44.5,
+          "fat_estimated": true,
+          "fiber_g": 11,
+          "estimated": false,
+          "note": "Eaten in two halves: ~half at lunch 14:48, other half finished 18:18 (was saving for dinner). Locked T1 values (Gemini spec 2026-09-30) \u2014 never deviate. No tortilla."
+        },
+        {
+          "name": "Fairlife Core Power Elite Chocolate (414 mL)",
+          "time": "15:06",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false,
+          "note": "Locked shake template (label 2026-09-30). ELITE 42g version."
+        },
+        {
+          "name": "Fairlife Core Power Elite Chocolate",
+          "time": "18:44",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "note": "Second shake today. Locked template 414mL (meal-templates.md) \u2014 never deviate."
+        },
+        {
+          "name": "Cheese sandwich (1/4) + 1 onion ring",
+          "time": "23:14",
+          "calories": 145,
+          "protein_g": 5,
+          "carbs_g": 14,
+          "fat_g": 7.5,
+          "note": "At parents' house. ESTIMATED (~): 1/4 grilled cheese ~100/4/9/5, 1 onion ring ~45/1/5/2.5. Not a template \u2014 estimates only."
+        }
+      ],
+      "totals": {
+        "calories": 1810,
+        "protein_g": 196,
+        "carbs_g": 131.5,
+        "fat_g": 63.0
+      },
+      "vs_target": {
+        "calories": -190,
+        "protein_g": -4,
+        "carbs_g": -48.5,
+        "fat_g": 13.0
+      },
+      "score": 9.1,
+      "grade": "A-",
+      "burn": {
+        "total_kcal": 3234.94,
+        "basal_kcal": 2021.38,
+        "active_kcal": 1213.56,
+        "steps": 6531,
+        "exercise_min": 111,
+        "projected": false,
+        "burn_note": "final from HealthKit server sync (complete 47/48 intervals): basal 2,021.38 + active 1,213.56 = 3,234.94. Active = 993 workout (2 measured sessions) + ~220.6 NEAT. Steps 6,531 = his live iPhone read at 23:14 (kept per the hard manual rule; server synced 6,941, +410 discrepancy noted). device.backfill invoked twice ~00:00-00:02 CDT but both timed out (node_invoke_timeout), no completion handoff, phone not seen since 23:37 CDT -- backfill unconfirmed; retry when the iPhone is next reachable.",
+        "steps_reported": 6531,
+        "steps_reported_at": "2026-10-03T23:14:00-05:00",
+        "steps_source": "his live iPhone read 23:14 (kept per hard rule); HealthKit server synced 6,941 at final",
+        "sessions": [
+          {
+            "label": "Strength training",
+            "minutes": 76,
+            "kcal": 626,
+            "time": "12:28-13:44",
+            "note": "hypertrophy Day 4, avg HR 119"
+          },
+          {
+            "label": "Incline walk (indoor)",
+            "minutes": 30,
+            "kcal": 367,
+            "time": "~13:53-14:23",
+            "note": "avg HR 148"
+          }
+        ],
+        "workout_active_kcal": 993,
+        "distance_m": 5190,
+        "neat_kcal": 220.56,
+        "estimated": false
+      },
+      "expenditure_score": 8.3,
+      "expenditure_grade": "B",
+      "deficit_score": 6.1,
+      "deficit_grade": "D",
+      "deficit_kcal": 1425,
+      "deficit_pct_bw_per_week": 1.39,
+      "day_score": 6.1,
+      "day_grade": "D",
+      "day_provisional": false
+    },
+    {
+      "date": "2026-10-04",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Magic Spoon Cocoa \u00d72 (74g, weighed)",
+          "calories": 280,
+          "protein_g": 26,
+          "carbs_g": 30,
+          "fat_g": 14,
+          "estimated": false,
+          "time": "12:25"
+        },
+        {
+          "name": "Fairlife 2% milk 306g (weighed)",
+          "calories": 153,
+          "protein_g": 16.6,
+          "carbs_g": 7.7,
+          "fat_g": 5.7,
+          "estimated": true,
+          "time": "12:25"
+        },
+        {
+          "name": "Banana 153g (weighed)",
+          "calories": 136,
+          "protein_g": 1.7,
+          "carbs_g": 34.8,
+          "fat_g": 0.5,
+          "estimated": true,
+          "time": "12:25"
+        },
+        {
+          "name": "Fairlife Core Power Elite Chocolate (protein shake)",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false,
+          "time": "15:00"
+        },
+        {
+          "name": "Thai leftover \u2014 jasmine rice ~200g (photo est.)",
+          "calories": 260,
+          "protein_g": 5,
+          "carbs_g": 57,
+          "fat_g": 1,
+          "estimated": true,
+          "time": "17:15"
+        },
+        {
+          "name": "Thai leftover \u2014 mussaman curry: ~4 pc chicken + ~4 pc potato + sauce (photo est.)",
+          "calories": 360,
+          "protein_g": 34,
+          "carbs_g": 23,
+          "fat_g": 14,
+          "estimated": true,
+          "time": "17:15"
+        },
+        {
+          "name": "Chipotle T1 bowl (full)",
+          "calories": 865,
+          "protein_g": 75,
+          "carbs_g": 51.5,
+          "fat_g": 44.5,
+          "estimated": false,
+          "time": "20:20"
+        }
+      ],
+      "totals": {
+        "calories": 2284,
+        "protein_g": 200.3,
+        "carbs_g": 213.0,
+        "fat_g": 83.2
+      },
+      "vs_target": {
+        "calories": 284,
+        "protein_g": 0.3,
+        "carbs_g": 33.0,
+        "fat_g": 33.2
+      },
+      "score": 8.5,
+      "grade": "B",
+      "expenditure_score": 8.1,
+      "expenditure_grade": "B-",
+      "deficit_score": null,
+      "deficit_grade": "pending",
+      "deficit_kcal": -41,
+      "deficit_pct_bw_per_week": -0.04,
+      "day_score": 8.3,
+      "day_grade": "B",
+      "day_provisional": true,
+      "burn": {
+        "total_kcal": 2243,
+        "basal_kcal": 1621,
+        "active_kcal": 622,
+        "steps": 11004,
+        "steps_source": "iphone-manual",
+        "steps_reported_at": "20:22",
+        "exercise_min": 30,
+        "sessions": [
+          {
+            "label": "Incline walk",
+            "minutes": 30,
+            "kcal": 352,
+            "distance_m": 2409
+          }
+        ],
+        "projected": false,
+        "estimated": false,
+        "burn_note": "measured HealthKit so far (~7 PM) \u2014 basal 1,621 + active 622 (walk 352 + other movement 270); 8,000 live iPhone steps, projecting ~10,500 by end of shift; day in progress, nightly sync finalizes | NIGHTLY 2026-10-08 ~00:06 CDT: device.backfill for 2026-10-04..07 FAILED twice (iPhone offline, node_live_connection_required; last seen 23:36 CDT 2026-10-07) - no completion handoff. Tracker keeps last good data. Retry: backfill when the iPhone is next reachable in Muse. Unverified server copy (48/48) for 10/04: 12,970 steps / 949 active / 2,162 basal vs his 11,004-step phone read at 22:59 - manual number kept per the hard rule; burn total stays on the manual-based 2,243.",
+        "intraday": true,
+        "distance_m": 2409,
+        "steps_note": "11,004 steps \u2014 his live phone read at 22:59, beat the 10,500 projection",
+        "preliminary": true
+      }
+    },
+    {
+      "date": "2026-10-05",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Banana 176g (weighed)",
+          "calories": 156,
+          "protein_g": 2.0,
+          "carbs_g": 40.0,
+          "fat_g": 0.6,
+          "estimated": false,
+          "time": "07:30"
+        },
+        {
+          "name": "Fairlife 2% milk 300g (weighed)",
+          "calories": 150,
+          "protein_g": 16.3,
+          "carbs_g": 7.5,
+          "fat_g": 5.6,
+          "estimated": false,
+          "time": "07:30"
+        },
+        {
+          "name": "Magic Spoon Cocoa x2 (74g, weighed)",
+          "calories": 280,
+          "protein_g": 26,
+          "carbs_g": 30,
+          "fat_g": 14,
+          "estimated": false,
+          "time": "07:30"
+        },
+        {
+          "name": "Celsius (1 can)",
+          "calories": 10,
+          "protein_g": 0,
+          "carbs_g": 2,
+          "fat_g": 0,
+          "estimated": false,
+          "time": "08:00"
+        },
+        {
+          "name": "Oikos Pro 20g x2 (strawberry + mixed berry)",
+          "calories": 280,
+          "protein_g": 40,
+          "carbs_g": 16,
+          "fat_g": 6,
+          "estimated": false,
+          "time": "11:04"
+        },
+        {
+          "name": "Mango Salmon Poke Bowl (label)",
+          "calories": 460,
+          "protein_g": 23,
+          "carbs_g": 72,
+          "fat_g": 8,
+          "estimated": false,
+          "time": "13:32"
+        },
+        {
+          "time": "17:25",
+          "name": "Fairlife Core Power Elite",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false
+        },
+        {
+          "time": "20:16",
+          "name": "Cookie Dough Drops Chocolate Chip x2",
+          "calories": 150,
+          "protein_g": 2,
+          "carbs_g": 21,
+          "fat_g": 7,
+          "estimated": false
+        },
+        {
+          "time": "21:05",
+          "name": "Wendy's Spicy Chicken Sandwich",
+          "calories": 500,
+          "protein_g": 28,
+          "carbs_g": 49,
+          "fat_g": 20,
+          "estimated": true
+        }
+      ],
+      "burn": {
+        "steps": 4123.0,
+        "steps_source": "healthkit-server-synced (stale - backfill failed; unverified)",
+        "active_kcal": 429.66,
+        "basal_kcal": 2167.24,
+        "total_kcal": 2596.9,
+        "exercise_min": 14.0,
+        "distance_m": 3248.1,
+        "projected": false,
+        "preliminary": true,
+        "estimated": false,
+        "burn_note": "NIGHTLY 2026-10-08 ~00:06 CDT: the 2026-10-06 midnight run found NO HealthKit data for 10/05 in the server copy and wrote nothing (no assumed numbers). Data has since appeared: complete 48/48 intervals, 4,123 steps / 430 active / 2,167 basal. device.backfill FAILED twice tonight (iPhone offline, node_live_connection_required; last seen 23:36 CDT 10/07), so these are UNVERIFIED server numbers, not backfill data. 10/05 was a 12-hour work shift - 4,123 steps is low but coverage is complete; flagging for his eyes. No manual phone reading exists for 10/05. Retry: backfill when the iPhone is next reachable in Muse."
+      },
+      "totals": {
+        "calories": 2216,
+        "protein_g": 179.3,
+        "carbs_g": 246.5,
+        "fat_g": 64.7
+      },
+      "vs_target": {
+        "calories": 216,
+        "protein_g": -20.7,
+        "carbs_g": 66.5,
+        "fat_g": 14.7
+      },
+      "score": 8.8,
+      "grade": "B+",
+      "expenditure_score": null,
+      "expenditure_grade": "\u2013",
+      "deficit_score": null,
+      "deficit_grade": "pending",
+      "deficit_kcal": 380.9,
+      "deficit_pct_bw_per_week": 0.37,
+      "day_score": 8.8,
+      "day_grade": "B+",
+      "day_provisional": true
+    },
+    {
+      "date": "2026-10-06",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "time": "08:00",
+          "name": "Banana (1 medium)",
+          "calories": 105,
+          "protein_g": 1.3,
+          "carbs_g": 27,
+          "fat_g": 0.4,
+          "estimated": true
+        },
+        {
+          "time": "10:33",
+          "name": "Oikos Pro 20g x2",
+          "calories": 280,
+          "protein_g": 40,
+          "carbs_g": 16,
+          "fat_g": 6,
+          "estimated": false
+        },
+        {
+          "time": "13:48",
+          "name": "Tuna & Avocado Bowl (whole pkg, label)",
+          "calories": 440,
+          "protein_g": 28,
+          "carbs_g": 58,
+          "fat_g": 11,
+          "estimated": false
+        },
+        {
+          "time": "16:45",
+          "name": "Coffee w/ 2 mini creamer packets",
+          "calories": 25,
+          "protein_g": 0.6,
+          "carbs_g": 5,
+          "fat_g": 2.5,
+          "estimated": true
+        },
+        {
+          "time": "18:10",
+          "name": "Combo plate (kafta + chicken, ~half plate, est from photos)",
+          "calories": 900,
+          "protein_g": 50,
+          "carbs_g": 75,
+          "fat_g": 40,
+          "estimated": true
+        }
+      ],
+      "burn": {
+        "steps": 5413.0,
+        "steps_source": "healthkit-server-synced (stale - backfill failed; unverified, 47/48 intervals)",
+        "active_kcal": 758.88,
+        "basal_kcal": 2042.16,
+        "total_kcal": 2801.04,
+        "exercise_min": 72.0,
+        "distance_m": 4402.0,
+        "projected": false,
+        "preliminary": true,
+        "estimated": false,
+        "burn_note": "NIGHTLY 2026-10-08 ~00:06 CDT: device.backfill for 2026-10-04..07 FAILED twice (iPhone offline, node_live_connection_required; last seen 23:36 CDT 2026-10-07) - no completion handoff. Burn from the UNVERIFIED server copy (47/48 intervals): 5,413 steps / 759 active / 2,042 basal. Retry: backfill when the iPhone is next reachable in Muse."
+      },
+      "totals": {
+        "calories": 1750,
+        "protein_g": 119.9,
+        "carbs_g": 181,
+        "fat_g": 59.9
+      },
+      "vs_target": {
+        "calories": -250,
+        "protein_g": -80.1,
+        "carbs_g": 1,
+        "fat_g": 9.9
+      },
+      "score": 8.3,
+      "grade": "B",
+      "expenditure_score": null,
+      "expenditure_grade": "\u2013",
+      "deficit_score": null,
+      "deficit_grade": "pending",
+      "deficit_kcal": 1051.0,
+      "deficit_pct_bw_per_week": 1.02,
+      "day_score": 8.3,
+      "day_grade": "B",
+      "day_provisional": true
+    },
+    {
+      "date": "2026-10-07",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "time": "12:17",
+          "name": "Cereal 69g ('spoon' \u2014 assumed Magic Spoon, unconfirmed)",
+          "calories": 261,
+          "protein_g": 24.2,
+          "carbs_g": 28.0,
+          "fat_g": 13.0,
+          "estimated": true
+        },
+        {
+          "time": "12:17",
+          "name": "Fairlife 2% milk 200g (assumed 2%)",
+          "calories": 100,
+          "protein_g": 10.9,
+          "carbs_g": 5.0,
+          "fat_g": 3.7,
+          "estimated": true
+        },
+        {
+          "time": "12:17",
+          "name": "Banana 168g (weighed)",
+          "calories": 149,
+          "protein_g": 1.8,
+          "carbs_g": 38.3,
+          "fat_g": 0.6,
+          "estimated": true
+        },
+        {
+          "time": "20:27",
+          "name": "T1 Chipotle bowl \u2014 standard order, bowl only (no tortilla) [locked template] \u2014 eaten ~20:27 w/ yogurts per his 20:27 report",
+          "calories": 865,
+          "protein_g": 75,
+          "carbs_g": 51.5,
+          "fat_g": 44.5,
+          "estimated": false,
+          "note": "Chipotle order confirmation email 2026-10-07 (conf 3QT-9AC), pickup 2:00 PM 1128 Lake St Oak Park; build matches locked T1 exactly (double chicken, light brown rice, fajita veggies, light cheese, guac, corn + green salsas, no beans)"
+        },
+        {
+          "time": "14:55",
+          "name": "Fairlife Core Power Elite Chocolate 42g (locked template)",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false
+        },
+        {
+          "time": "20:27",
+          "name": "Oikos Pro 20g x2 (strawberry + mixed berry) [locked template]",
+          "calories": 280,
+          "protein_g": 40,
+          "carbs_g": 16,
+          "fat_g": 6,
+          "estimated": false
+        }
+      ],
+      "burn": {
+        "steps": 8860,
+        "steps_source": "assumed-typical (projection - fix 2026-10-08: was mislabeled; his actual reported number is in steps_reported)",
+        "exercise_min": 76,
+        "active_kcal": 752,
+        "basal_kcal": 1927,
+        "total_kcal": 2679,
+        "projected": true,
+        "estimated": false,
+        "burn_note": "projected ~2,679 \u2014 your typical-day average (labeled); real sync replaces it tonight | NIGHTLY 2026-10-08 ~00:06 CDT: device.backfill for 2026-10-04..07 FAILED twice (iPhone offline, node_live_connection_required; last seen 23:36 CDT 2026-10-07) - no completion handoff. Tracker keeps last good data. Retry: backfill when the iPhone is next reachable in Muse. Unverified server snapshot (35/48 intervals, partial - basal only 1,498 of ~2,167): 9,676 steps / 1,075 active / 115 exercise min. His 6,850-step phone read at 8:51 PM is kept in steps_reported.",
+        "projection_method": "Typical-day assumption (standing 2026-09-30 rule): 6-day HealthKit average 2026-09-30..2026-10-06 (complete active days only, rest/partial excluded) \u2014 basal 1927, active 752 (raw avg 835 less 10% interim phantom-burn discount), steps 8,860, exercise 76 min. PROJECTED \u2014 nightly sync replaces with measured.",
+        "steps_reported": 6850,
+        "steps_reported_at": "8:51 PM",
+        "sessions": [
+          {
+            "label": "Strength training (Apple Watch)",
+            "minutes": 73,
+            "kcal": 552.5
+          }
+        ],
+        "preliminary": true
+      },
+      "totals": {
+        "calories": 1885,
+        "protein_g": 193.9,
+        "carbs_g": 147.8,
+        "fat_g": 71.3
+      },
+      "vs_target": {
+        "calories": -115,
+        "protein_g": -6.1,
+        "carbs_g": -32.2,
+        "fat_g": 21.3
+      },
+      "score": 9.0,
+      "grade": "A-",
+      "expenditure_score": 9.3,
+      "expenditure_grade": "A",
+      "deficit_score": 10.0,
+      "deficit_grade": "A+",
+      "deficit_kcal": 794,
+      "deficit_pct_bw_per_week": 0.77,
+      "day_score": 9.6,
+      "day_grade": "A",
+      "day_provisional": false
+    },
+    {
+      "date": "2026-10-08",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "time": "11:53",
+          "name": "Fairlife chocolate milk 330g (label: 140 cal/13g protein per 240mL)",
+          "calories": 193,
+          "protein_g": 18.0,
+          "carbs_g": 17.9,
+          "fat_g": 6.2,
+          "estimated": false
+        },
+        {
+          "time": "11:53",
+          "name": "Banana 130g",
+          "calories": 116,
+          "protein_g": 1.4,
+          "carbs_g": 29.6,
+          "fat_g": 0.4,
+          "estimated": true
+        },
+        {
+          "time": "11:53",
+          "name": "Magic Spoon Cocoa x2 (74g, weighed)",
+          "calories": 280,
+          "protein_g": 26,
+          "carbs_g": 30,
+          "fat_g": 14,
+          "estimated": false
+        },
+        {
+          "time": "14:30",
+          "name": "Fairlife Core Power Elite Chocolate 42g (locked template)",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false
+        },
+        {
+          "time": "17:10",
+          "name": "T1 Chipotle bowl \u2014 HALF (standard order, bowl only, no tortilla) [locked template, halved]",
+          "calories": 433,
+          "protein_g": 37.5,
+          "carbs_g": 25.8,
+          "fat_g": 22.3,
+          "estimated": false,
+          "note": "Full bowl ordered 1:20 PM (order email); eating in halves \u2014 half at ~17:10 confirmed, other half planned ~20:00"
+        },
+        {
+          "time": "17:10",
+          "name": "Oikos Pro 20g x1 [locked template]",
+          "calories": 140,
+          "protein_g": 20,
+          "carbs_g": 8,
+          "fat_g": 3,
+          "estimated": false,
+          "note": "Second yogurt planned ~20:00 with other chipotle half"
+        },
+        {
+          "time": "20:00",
+          "name": "T1 Chipotle bowl \u2014 HALF (standard order, bowl only, no tortilla) [locked template, halved]",
+          "calories": 433,
+          "protein_g": 37.5,
+          "carbs_g": 25.8,
+          "fat_g": 22.3,
+          "estimated": false,
+          "note": "Second half, confirmed eaten ~20:22"
+        },
+        {
+          "time": "20:00",
+          "name": "Oikos Pro 20g x1 [locked template]",
+          "calories": 140,
+          "protein_g": 20,
+          "carbs_g": 8,
+          "fat_g": 3,
+          "estimated": false,
+          "note": "Second yogurt, confirmed eaten ~20:22"
+        }
+      ],
+      "totals": {
+        "calories": 1965,
+        "protein_g": 202.4,
+        "carbs_g": 154.1,
+        "fat_g": 74.7
+      },
+      "vs_target": {
+        "calories": -35,
+        "protein_g": 2.4,
+        "carbs_g": -25.9,
+        "fat_g": 24.7
+      },
+      "score": 9.0,
+      "grade": "A-",
+      "burn": {
+        "steps": 9604,
+        "steps_source": "healthkit-sync (verified full-day backfill, fetched 2026-10-10 12:14 CDT)",
+        "exercise_min": 95,
+        "active_kcal": 991,
+        "basal_kcal": 2168,
+        "total_kcal": 3159,
+        "projected": false,
+        "estimated": false,
+        "burn_note": "NIGHTLY 2026-10-11: verified full-day HealthKit backfill via Health Sync app - 9604 steps, 991 active + 2168 basal = 3159. Replaces the stale 45/48-interval server copy (7560 steps / 2946 burn).",
+        "sessions": [
+          {
+            "label": "Strength training (Apple Watch)",
+            "minutes": 46,
+            "kcal": 416
+          },
+          {
+            "label": "Walking",
+            "minutes": 32,
+            "kcal": 135
+          }
+        ],
+        "deficit_kcal": 1194,
+        "deficit_pct_bw_per_week": 1.16,
+        "server_snapshot_at": "2026-10-11T00:15:00-05:00"
+      },
+      "expenditure_score": 8.8,
+      "expenditure_grade": "B+",
+      "deficit_score": 10.0,
+      "deficit_grade": "A+",
+      "deficit_kcal": 1194,
+      "deficit_pct_bw_per_week": 1.16,
+      "day_score": 9.4,
+      "day_grade": "A",
+      "day_provisional": false
+    },
+    {
+      "date": "2026-10-09",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Oreos x3",
+          "calories": 160,
+          "protein_g": 2,
+          "carbs_g": 21,
+          "fat_g": 7,
+          "estimated": true
+        },
+        {
+          "name": "Yogurt x2 (type unknown, ~Greek cups)",
+          "calories": 220,
+          "protein_g": 26,
+          "carbs_g": 14,
+          "fat_g": 0,
+          "estimated": true
+        },
+        {
+          "name": "Celsius",
+          "calories": 10,
+          "protein_g": 0,
+          "carbs_g": 2,
+          "fat_g": 0,
+          "estimated": false
+        }
+      ],
+      "totals": {
+        "calories": 390,
+        "protein_g": 28,
+        "carbs_g": 37,
+        "fat_g": 7.0
+      },
+      "vs_target": {
+        "calories": -1610,
+        "protein_g": -172,
+        "carbs_g": -103,
+        "fat_g": -61.0
+      },
+      "burn": {
+        "steps": 1676,
+        "steps_source": "healthsync-sqlite",
+        "active_kcal": 39,
+        "basal_kcal": 1946,
+        "raw_basal_kcal": 1946,
+        "raw_total_kcal": 1985,
+        "total_kcal": 1985,
+        "exercise_min": 6,
+        "distance_m": 1000,
+        "sessions": [],
+        "projected": false,
+        "estimated": false,
+        "intraday": false,
+        "complete": true,
+        "sync_at": "2026-10-14T16:51:52+00:00",
+        "burn_note": "measured \u2014 HealthKit sync as of 11:51 AM"
+      },
+      "score": 5.2,
+      "grade": "D",
+      "expenditure_score": 2.7,
+      "expenditure_grade": "D",
+      "deficit_score": 0.0,
+      "deficit_grade": "D",
+      "deficit_kcal": 1595,
+      "deficit_pct_bw_per_week": 1.55,
+      "day_score": 0.0,
+      "day_grade": "D",
+      "day_provisional": false
+    },
+    {
+      "date": "2026-10-10",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [],
+      "totals": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0
+      },
+      "vs_target": {
+        "calories": -2000,
+        "protein_g": -200,
+        "carbs_g": -180,
+        "fat_g": -50
+      },
+      "burn": {
+        "steps": 2352,
+        "steps_source": "healthkit-sync (backfill filled in overnight; basal 2086 ~= full-day)",
+        "exercise_min": 5,
+        "active_kcal": 141,
+        "basal_kcal": 2086,
+        "total_kcal": 2227,
+        "projected": false,
+        "estimated": false,
+        "burn_note": "NIGHTLY 2026-10-12 ~00:05 CDT: the 2026-10-10 backfill landed overnight (replacing the 347-step 00:00 fragment). 2,352 steps / 141 active / 2,086 basal / 5 exercise min - a genuinely low-activity rest Saturday. No deficit computed: intake on 2026-10-10 was never reported (UNKNOWN, not zero).",
+        "intake_note": "No meals reported on 2026-10-10 (NUTRITION-LOG.md: 0 meals, 0g/200g) - intake is UNKNOWN, not confirmed zero.",
+        "server_snapshot_at": "2026-10-12T00:05:00-05:00"
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true
+    },
+    {
+      "date": "2026-10-11",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Magic Spoon Cocoa x2 (74g)",
+          "time": "12:05",
+          "calories": 280,
+          "protein_g": 26,
+          "carbs_g": 30,
+          "fat_g": 14,
+          "estimated": false,
+          "note": "Locked label values T2: 140/13P/15C/7F per cup x2"
+        },
+        {
+          "name": "Fairlife fat-free milk 251g",
+          "time": "12:05",
+          "calories": 84,
+          "protein_g": 13.6,
+          "carbs_g": 6.3,
+          "fat_g": 0,
+          "estimated": false,
+          "note": "Fat-free default from 2026-10-11: 80/13P/6C/0F per 240g, scaled to actual 251g pour"
+        },
+        {
+          "name": "Blueberries 75g",
+          "time": "12:05",
+          "calories": 42,
+          "protein_g": 0.5,
+          "carbs_g": 11,
+          "fat_g": 0.3,
+          "estimated": true,
+          "note": "1/2 cup on cereal"
+        },
+        {
+          "name": "RAW Protein Bar - Peanut Butter Fudge (60g)",
+          "time": "14:18",
+          "calories": 260,
+          "protein_g": 21,
+          "carbs_g": 18,
+          "fat_g": 14,
+          "estimated": false,
+          "note": "Label values per bar: 260/21P/18C/14F (sat fat 8g, fiber 2g, sugars 3g)"
+        },
+        {
+          "name": "T1 Chipotle bowl (half, NO guac today)",
+          "time": "17:17",
+          "calories": 318,
+          "protein_g": 36.5,
+          "carbs_g": 21.8,
+          "fat_g": 11.3,
+          "estimated": true,
+          "note": "T1 minus std guac (230/2P/8C/22F) = 635/73P/43.5C/22.5F full; half logged. eaten."
+        },
+        {
+          "name": "T1 Chipotle bowl (half, NO guac today)",
+          "time": "20:00",
+          "calories": 318,
+          "protein_g": 36.5,
+          "carbs_g": 21.8,
+          "fat_g": 11.3,
+          "estimated": true,
+          "note": "T1 minus std guac (230/2P/8C/22F) = 635/73P/43.5C/22.5F full; half logged. planned."
+        },
+        {
+          "name": "SHAKE \u2014 Fairlife Core Power Elite Chocolate (414 mL)",
+          "time": "17:25",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false,
+          "note": "Locked template values: 230/42P/9C/3.5F"
+        },
+        {
+          "name": "Oikos Pro 20g x2",
+          "time": "20:00",
+          "calories": 280,
+          "protein_g": 40,
+          "carbs_g": 16,
+          "fat_g": 6,
+          "estimated": false,
+          "note": "Locked template: 140/20P/8C/3F each x2, planned tonight"
+        }
+      ],
+      "totals": {
+        "calories": 1812,
+        "protein_g": 216.1,
+        "carbs_g": 133.9,
+        "fat_g": 60.4
+      },
+      "vs_target": {
+        "calories": -188,
+        "protein_g": 16.1,
+        "carbs_g": -46.1,
+        "fat_g": 10.4
+      },
+      "score": 9.1,
+      "grade": "A-",
+      "burn": {
+        "steps": 11205,
+        "steps_source": "healthsync-sqlite",
+        "active_kcal": 359,
+        "basal_kcal": 1989,
+        "total_kcal": 2348,
+        "exercise_min": 32,
+        "distance_m": 7000,
+        "sessions": [
+          {
+            "label": "Walking",
+            "minutes": 15,
+            "kcal": 153
+          }
+        ],
+        "projected": false,
+        "estimated": false,
+        "intraday": false,
+        "sync_at": "2026-10-13T02:51:56+00:00",
+        "burn_note": "measured \u2014 HealthKit sync as of 9:51 PM"
+      },
+      "expenditure_score": 7.4,
+      "expenditure_grade": "C",
+      "deficit_score": 7.7,
+      "deficit_grade": "C+",
+      "deficit_kcal": 536,
+      "deficit_pct_bw_per_week": 0.52,
+      "day_score": 7.7,
+      "day_grade": "C+",
+      "day_provisional": false
+    },
+    {
+      "date": "2026-10-12",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Starbucks Impossible Breakfast Sandwich",
+          "time": "11:47",
+          "calories": 420,
+          "protein_g": 22,
+          "carbs_g": 36,
+          "fat_g": 23,
+          "estimated": false,
+          "note": "Starbucks published values"
+        },
+        {
+          "name": "Starbucks Grande Caramel Frappuccino with java chips",
+          "time": "11:47",
+          "calories": 430,
+          "protein_g": 5,
+          "carbs_g": 60,
+          "fat_g": 17,
+          "estimated": true,
+          "note": "Base grande caramel frap 380/4P/55C/15F + java chips ~50 cal"
+        },
+        {
+          "name": "Protein bar (label photo)",
+          "time": "11:47",
+          "calories": 170,
+          "protein_g": 12,
+          "carbs_g": 22,
+          "fat_g": 5,
+          "estimated": false,
+          "note": "Label: 170 cal, 12g protein, 22g carbs, 5g fat, 45g bar"
+        },
+        {
+          "name": "Scrambled eggs x3, whole (dad made)",
+          "time": "13:26",
+          "calories": 240,
+          "protein_g": 19,
+          "carbs_g": 1,
+          "fat_g": 17,
+          "estimated": true,
+          "note": "~215 eggs + ~25 cooking oil"
+        },
+        {
+          "name": "Toast, 2 slices whole wheat",
+          "time": "13:26",
+          "calories": 160,
+          "protein_g": 8,
+          "carbs_g": 28,
+          "fat_g": 2,
+          "estimated": true,
+          "note": "From photo, plain toasted"
+        },
+        {
+          "name": "Ketchup ~4 tbsp",
+          "time": "13:26",
+          "calories": 70,
+          "protein_g": 0,
+          "carbs_g": 18,
+          "fat_g": 0,
+          "estimated": true,
+          "note": "Generous pour in photo"
+        },
+        {
+          "name": "Aldi apple cereal bar (37g)",
+          "time": "14:56",
+          "calories": 130,
+          "protein_g": 2,
+          "carbs_g": 24,
+          "fat_g": 3,
+          "estimated": false,
+          "note": "Label: 130 cal, 2g protein, 24g carbs, 3g fat"
+        },
+        {
+          "name": "Ramen bowl \u2014 Tenichi (from photo)",
+          "time": "17:45",
+          "calories": 750,
+          "protein_g": 45,
+          "carbs_g": 85,
+          "fat_g": 28,
+          "estimated": true,
+          "note": "Photo: noodles, creamy spicy broth, 2 thick chicken chashu slices (~35g P), ajitama egg, spinach, bean sprouts"
+        },
+        {
+          "name": "Thai iced tea (large, Tenichi)",
+          "time": "17:45",
+          "calories": 300,
+          "protein_g": 3,
+          "carbs_g": 55,
+          "fat_g": 8,
+          "estimated": true,
+          "note": "Sweetened condensed milk tea, large sealed cup in photo"
+        },
+        {
+          "name": "Fairlife Core Power Elite shake",
+          "time": "22:45",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false,
+          "note": "Label per Anwar: 42g protein, 230 cal \u2014 drank post-workout at home"
+        }
+      ],
+      "totals": {
+        "calories": 2900,
+        "protein_g": 158,
+        "carbs_g": 338,
+        "fat_g": 106.5
+      },
+      "vs_target": {
+        "calories": 670,
+        "protein_g": -84,
+        "carbs_g": 149,
+        "fat_g": 53.0
+      },
+      "score": 6.7,
+      "grade": "D",
+      "burn": {
+        "steps": 13064,
+        "steps_source": "healthsync-sqlite",
+        "active_kcal": 1536,
+        "basal_kcal": 2119,
+        "total_kcal": 3655,
+        "exercise_min": 190,
+        "distance_m": 9000,
+        "sessions": [
+          {
+            "label": "Walking",
+            "minutes": 42,
+            "kcal": 181
+          },
+          {
+            "label": "Strength training (Apple Watch)",
+            "minutes": 81,
+            "kcal": 708
+          },
+          {
+            "label": "Walking",
+            "minutes": 45,
+            "kcal": 433
+          }
+        ],
+        "projected": false,
+        "estimated": false,
+        "intraday": false,
+        "sync_at": "2026-10-14T05:01:07+00:00",
+        "burn_note": "NIGHTLY 2026-10-14 ~00:00 CDT REVISION: full-day Health Sync backfill revised 2026-10-12 upward overnight (row updated 2026-10-14T05:01:07Z) - 13,064 steps (was 12,306), 1,536 active + 2,119 basal = 3,655 burn (was 3,423), 190 exercise min (was 186). Deficit recomputed against the final 2,900 kcal intake: 3,655 - 2,900 = 755 kcal (was 523)."
+      },
+      "expenditure_score": 10,
+      "expenditure_grade": "A+",
+      "deficit_score": 10.0,
+      "deficit_grade": "A+",
+      "deficit_kcal": 755,
+      "deficit_pct_bw_per_week": 0.74,
+      "day_score": 9.2,
+      "day_grade": "A-",
+      "day_provisional": false
+    },
+    {
+      "date": "2026-10-13",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "T2 v3 weighed: Magic Spoon Cocoa 65g + Fairlife 0% 410g + blueberries 103g",
+          "calories": 440,
+          "protein_g": 46,
+          "carbs_g": 52,
+          "fat_g": 13,
+          "estimated": true
+        },
+        {
+          "name": "Magic Spoon Cocoa +35g (second helping)",
+          "calories": 132,
+          "protein_g": 12,
+          "carbs_g": 14,
+          "fat_g": 7,
+          "estimated": true
+        },
+        {
+          "name": "Fairlife Core Power Chocolate shake (14 oz)",
+          "time": "16:59",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false
+        },
+        {
+          "name": "RAW Protein Bar \u2014 Peanut Butter Fudge",
+          "time": "16:59",
+          "calories": 270,
+          "protein_g": 21,
+          "carbs_g": 22,
+          "fat_g": 10,
+          "estimated": true
+        },
+        {
+          "name": "Farmer's Fridge High Protein Pesto Chicken Bowl",
+          "time": "20:17",
+          "calories": 740,
+          "protein_g": 45,
+          "carbs_g": 40,
+          "fat_g": 45,
+          "estimated": false
+        },
+        {
+          "name": "Oikos Pro yogurt cups x2",
+          "time": "20:17",
+          "calories": 320,
+          "protein_g": 40,
+          "carbs_g": 20,
+          "fat_g": 6,
+          "estimated": true
+        }
+      ],
+      "totals": {
+        "calories": 2132,
+        "protein_g": 206,
+        "carbs_g": 157,
+        "fat_g": 84.5
+      },
+      "vs_target": {
+        "calories": 132,
+        "protein_g": 6,
+        "carbs_g": 17,
+        "fat_g": 16.5
+      },
+      "score": 9.2,
+      "grade": "A-",
+      "burn": {
+        "steps": 7584,
+        "steps_source": "healthsync-sqlite",
+        "active_kcal": 511,
+        "basal_kcal": 2184,
+        "raw_basal_kcal": 2184,
+        "raw_total_kcal": 2695,
+        "total_kcal": 2695,
+        "exercise_min": 39,
+        "distance_m": 5000,
+        "sessions": [
+          {
+            "label": "Walking",
+            "minutes": 31,
+            "kcal": 157
+          }
+        ],
+        "projected": false,
+        "estimated": false,
+        "intraday": false,
+        "complete": true,
+        "sync_at": "2026-10-15T04:43:00+00:00",
+        "burn_note": "measured \u2014 HealthKit sync as of 11:43 PM"
+      },
+      "expenditure_score": 7.2,
+      "expenditure_grade": "C-",
+      "deficit_score": 8.0,
+      "deficit_grade": "B-",
+      "deficit_kcal": 563,
+      "deficit_pct_bw_per_week": 0.55,
+      "day_score": 8.0,
+      "day_grade": "B-",
+      "day_provisional": false
+    },
+    {
+      "date": "2026-10-14",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Magic Spoon Cocoa 74g + Fairlife 0% milk 328g",
+          "time": "12:31",
+          "calories": 389,
+          "protein_g": 44,
+          "carbs_g": 38,
+          "fat_g": 14,
+          "estimated": true
+        },
+        {
+          "name": "Fairlife Core Power Elite Chocolate (414 mL)",
+          "time": "15:05",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false
+        },
+        {
+          "name": "Chipotle T1 bowl (double chicken)",
+          "time": "20:00",
+          "calories": 865,
+          "protein_g": 75,
+          "carbs_g": 51.5,
+          "fat_g": 44.5,
+          "estimated": false
+        },
+        {
+          "name": "Oikos Pro 20g x2",
+          "time": "20:00",
+          "calories": 280,
+          "protein_g": 40,
+          "carbs_g": 16,
+          "fat_g": 6,
+          "estimated": false
+        },
+        {
+          "name": "RAW Protein Bar, Peanut Butter Fudge",
+          "time": "20:00",
+          "calories": 260,
+          "protein_g": 21,
+          "carbs_g": 18,
+          "fat_g": 14,
+          "estimated": false
+        }
+      ],
+      "totals": {
+        "calories": 2024,
+        "protein_g": 222,
+        "carbs_g": 132.5,
+        "fat_g": 82.0
+      },
+      "vs_target": {
+        "calories": 24,
+        "protein_g": 22,
+        "carbs_g": -7.5,
+        "fat_g": 14.0
+      },
+      "score": 9.5,
+      "grade": "A",
+      "expenditure_score": 10.0,
+      "expenditure_grade": "A+",
+      "deficit_score": 6.3,
+      "deficit_grade": "D",
+      "deficit_kcal": 1186,
+      "deficit_pct_bw_per_week": 1.16,
+      "day_score": 6.3,
+      "day_grade": "D",
+      "day_provisional": false,
+      "burn": {
+        "steps": 9986,
+        "steps_source": "healthsync-sqlite",
+        "active_kcal": 1058,
+        "basal_kcal": 2152,
+        "raw_basal_kcal": 2152,
+        "raw_total_kcal": 3210,
+        "total_kcal": 3210,
+        "exercise_min": 121,
+        "distance_m": 7000,
+        "sessions": [
+          {
+            "label": "Strength training (Apple Watch)",
+            "minutes": 63,
+            "kcal": 467
+          },
+          {
+            "label": "Walking",
+            "minutes": 35,
+            "kcal": 186
+          }
+        ],
+        "projected": false,
+        "estimated": false,
+        "intraday": false,
+        "complete": true,
+        "sync_at": "2026-10-16T05:03:02+00:00",
+        "burn_note": "measured \u2014 HealthKit sync as of 12:03 AM"
+      }
+    },
+    {
+      "date": "2026-10-15",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Magic Spoon Cocoa 93g + Fairlife 0% milk ~275g (milk estimated, scale zeroed mid-pour)",
+          "time": "08:05",
+          "calories": 453,
+          "protein_g": 49,
+          "carbs_g": 46,
+          "fat_g": 18,
+          "estimated": true
+        },
+        {
+          "name": "Oikos Pro 20g",
+          "time": "11:26",
+          "calories": 140,
+          "protein_g": 20,
+          "carbs_g": 8,
+          "fat_g": 3,
+          "estimated": false
+        },
+        {
+          "name": "RAW Protein Bar \u2014 Peanut Butter Fudge",
+          "time": "11:26",
+          "calories": 260,
+          "protein_g": 21,
+          "carbs_g": 18,
+          "fat_g": 14,
+          "estimated": false
+        },
+        {
+          "name": "Oikos Pro 20g",
+          "time": "14:30",
+          "calories": 140,
+          "protein_g": 20,
+          "carbs_g": 8,
+          "fat_g": 3,
+          "estimated": false
+        },
+        {
+          "name": "Fairlife Core Power Chocolate shake (14 oz)",
+          "time": "14:30",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false
+        },
+        {
+          "name": "Jerusalem Cafe Combination Feast (full platter, finished 22:58): beef shish kabob, kifta, chicken shawarma, falafel, rice, veg",
+          "time": "16:41",
+          "calories": 1200,
+          "protein_g": 62,
+          "carbs_g": 105,
+          "fat_g": 55,
+          "estimated": true
+        },
+        {
+          "name": "Jerusalem Cafe hummus (sauce cup ~2 oz) + pita bread (1 whole, photo)",
+          "time": "22:58",
+          "calories": 280,
+          "protein_g": 8,
+          "carbs_g": 38,
+          "fat_g": 10,
+          "estimated": true
+        }
+      ],
+      "totals": {
+        "calories": 2703,
+        "protein_g": 222,
+        "carbs_g": 232,
+        "fat_g": 106.5
+      },
+      "vs_target": {
+        "calories": 703,
+        "protein_g": 22,
+        "carbs_g": 92,
+        "fat_g": 38.5
+      },
+      "score": 7.7,
+      "grade": "C+",
+      "burn": {
+        "steps": 8184,
+        "steps_source": "healthsync-sqlite",
+        "active_kcal": 1146,
+        "basal_kcal": 2186,
+        "raw_basal_kcal": 2186,
+        "raw_total_kcal": 3332,
+        "total_kcal": 3332,
+        "exercise_min": 132,
+        "distance_m": 6000,
+        "sessions": [
+          {
+            "label": "Strength training (Apple Watch)",
+            "minutes": 79,
+            "kcal": 541
+          },
+          {
+            "label": "Walking",
+            "minutes": 34,
+            "kcal": 257
+          }
+        ],
+        "projected": false,
+        "estimated": false,
+        "intraday": false,
+        "complete": true,
+        "sync_at": "2026-10-17T05:01:49+00:00",
+        "burn_note": "measured \u2014 HealthKit sync as of 12:01 AM"
+      },
+      "expenditure_score": 9.1,
+      "expenditure_grade": "A-",
+      "deficit_score": 9.0,
+      "deficit_grade": "A-",
+      "deficit_kcal": 629,
+      "deficit_pct_bw_per_week": 0.61,
+      "day_score": 8.7,
+      "day_grade": "B+",
+      "day_provisional": false
+    },
+    {
+      "date": "2026-10-16",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "T2 v3 breakfast: Magic Spoon Cocoa 72g + Fairlife 0% milk 222g + blueberries 99g",
+          "time": "10:27",
+          "calories": 401,
+          "protein_g": 38,
+          "carbs_g": 49,
+          "fat_g": 14,
+          "estimated": true,
+          "note": "His actual grams; scaled from locked label values (cereal 140cal/37g, milk 80cal/240g, blueberries ~57cal/100g). Template nominal ~402 cal / ~40g P."
+        },
+        {
+          "name": "Second bowl: Magic Spoon Cocoa 34g + Fairlife 0% milk 122g",
+          "time": "10:32",
+          "calories": 170,
+          "protein_g": 19,
+          "carbs_g": 17,
+          "fat_g": 6,
+          "estimated": true,
+          "note": "Scaled from locked label values."
+        },
+        {
+          "name": "T1 Chipotle bowl (standard build, half portion \u2014 other half later)",
+          "time": "16:05",
+          "calories": 433,
+          "protein_g": 37.5,
+          "carbs_g": 25.8,
+          "fat_g": 22.3,
+          "estimated": false,
+          "note": "Post-gym; half of the 865 kcal / 75g P locked template bowl"
+        },
+        {
+          "name": "T1 Chipotle bowl (standard build, second half)",
+          "time": "20:07",
+          "calories": 433,
+          "protein_g": 37.5,
+          "carbs_g": 25.8,
+          "fat_g": 22.3,
+          "estimated": false,
+          "note": "Dinner; completes the full locked-template bowl"
+        },
+        {
+          "name": "Fairlife shake (finisher)",
+          "time": "20:13",
+          "calories": 150,
+          "protein_g": 26,
+          "carbs_g": 5,
+          "fat_g": 2.5,
+          "estimated": true,
+          "note": "Logged as Core Power 26g values; product TBC by Anwar (Elite 42g or milk differ)"
+        },
+        {
+          "name": "Celsius energy drink (full can, 200mg caffeine)",
+          "time": "10:00",
+          "calories": 10,
+          "protein_g": 0,
+          "carbs_g": 2,
+          "fat_g": 0,
+          "estimated": true,
+          "note": "Morning caffeine (his correction 22:07 \u2014 NOT at night); cleared well before bedtime"
+        },
+        {
+          "name": "Fairlife Core Power shake (26g) \u2014 second of the day",
+          "time": "23:32",
+          "calories": 150,
+          "protein_g": 26,
+          "carbs_g": 5,
+          "fat_g": 2.5,
+          "estimated": true,
+          "note": "Reported 23:32 as he was deciding on sleep; same logged values as the confirmed first shake"
+        }
+      ],
+      "totals": {
+        "calories": 1747,
+        "protein_g": 184.0,
+        "carbs_g": 129.6,
+        "fat_g": 69.6
+      },
+      "vs_target": {
+        "calories": -253,
+        "protein_g": -16.0,
+        "carbs_g": -10.4,
+        "fat_g": 1.6
+      },
+      "score": 9.3,
+      "grade": "A",
+      "burn": {
+        "steps": 6045,
+        "steps_source": "healthsync-sqlite",
+        "active_kcal": 1294,
+        "basal_kcal": 2044,
+        "raw_basal_kcal": 2044,
+        "raw_total_kcal": 3338,
+        "total_kcal": 3338,
+        "exercise_min": 149,
+        "distance_m": 4000,
+        "sessions": [
+          {
+            "label": "Strength training (Apple Watch)",
+            "minutes": 75,
+            "kcal": 581
+          },
+          {
+            "label": "Strength training (Apple Watch)",
+            "minutes": 31,
+            "kcal": 236
+          },
+          {
+            "label": "Walking",
+            "minutes": 35,
+            "kcal": 398
+          }
+        ],
+        "projected": false,
+        "estimated": false,
+        "intraday": false,
+        "complete": true,
+        "sync_at": "2026-10-18T05:01:45+00:00",
+        "burn_note": "measured \u2014 HealthKit sync as of 12:01 AM"
+      },
+      "expenditure_score": 8.0,
+      "expenditure_grade": "B-",
+      "deficit_score": 0.0,
+      "deficit_grade": "D",
+      "deficit_kcal": 1591,
+      "deficit_pct_bw_per_week": 1.55,
+      "day_score": 0.0,
+      "day_grade": "D",
+      "day_provisional": false,
+      "burn_preliminary_note": "Nightly 2026-10-17: Health Sync fetch OK but the 2026-10-16 row fails the basal completeness bar (1,389 < 85% of typical), and carries no resting HR / HRV samples. Kept the measured-so-far burn per the backfill-failure fallback \u2014 never overwrite with assumed-typical numbers. Steps/activity/sessions are measured (3 sessions: strength 75+31 min, walking 35 min); only basal (and therefore burn/deficit) is incomplete."
+    },
+    {
+      "date": "2026-10-17",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "T2 v3 breakfast: Magic Spoon Cocoa 96g + Fairlife 0% milk 366g",
+          "calories": 485,
+          "protein_g": 53.6,
+          "carbs_g": 48.1,
+          "fat_g": 18.2,
+          "estimated": false
+        },
+        {
+          "name": "Chipotle T1 bowl \u2014 half (eaten 5:00 PM)",
+          "calories": 432.5,
+          "protein_g": 37.5,
+          "carbs_g": 25.8,
+          "fat_g": 22.3,
+          "estimated": false
+        },
+        {
+          "name": "Chipotle T1 bowl \u2014 second half (finished ~7:00 PM)",
+          "calories": 432.5,
+          "protein_g": 37.5,
+          "carbs_g": 25.8,
+          "fat_g": 22.3,
+          "estimated": false
+        },
+        {
+          "name": "Fairlife Core Power Elite Chocolate (414 mL)",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false
+        }
+      ],
+      "totals": {
+        "calories": 1580.0,
+        "protein_g": 170.6,
+        "carbs_g": 108.7,
+        "fat_g": 66.3
+      },
+      "vs_target": {
+        "calories": -420.0,
+        "protein_g": -29.4,
+        "carbs_g": -31.3,
+        "fat_g": -1.7
+      },
+      "score": 8.9,
+      "grade": "B+",
+      "expenditure_score": 9.8,
+      "expenditure_grade": "A+",
+      "deficit_score": 0.0,
+      "deficit_grade": "D",
+      "deficit_kcal": 1645.0,
+      "deficit_pct_bw_per_week": 1.6,
+      "day_score": 0.0,
+      "day_grade": "D",
+      "day_provisional": false,
+      "burn": {
+        "steps": 9521,
+        "steps_source": "healthsync-sqlite",
+        "active_kcal": 1107,
+        "basal_kcal": 2118,
+        "raw_basal_kcal": 2118,
+        "raw_total_kcal": 3225,
+        "total_kcal": 3225,
+        "exercise_min": 99,
+        "distance_m": 7000,
+        "sessions": [
+          {
+            "label": "Strength training (Apple Watch)",
+            "minutes": 52,
+            "kcal": 382
+          },
+          {
+            "label": "Walking",
+            "minutes": 30,
+            "kcal": 374
+          }
+        ],
+        "projected": false,
+        "estimated": false,
+        "intraday": false,
+        "complete": true,
+        "sync_at": "2026-10-18T14:37:43+00:00",
+        "burn_note": "measured \u2014 HealthKit sync as of 9:37 AM"
+      },
+      "burn_preliminary_note": "Nightly 2026-10-18: Health Sync fetch OK but the 2026-10-17 row fails the basal completeness bar (1,443 < 85% of typical ~2,134, and < 1,500 floor), and carries no resting HR / HRV samples. Kept the measured-so-far burn per the backfill-failure fallback \u2014 never overwrite with assumed-typical numbers. Steps/activity/sessions are measured (2 sessions: strength 52 min, walking 30 min); only basal (and therefore burn/deficit) is incomplete."
+    },
+    {
+      "date": "2026-10-18",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Magic Spoon Cocoa 72g + Fairlife 2% milk 304g",
+          "calories": 424,
+          "protein_g": 41.8,
+          "carbs_g": 36.8,
+          "fat_g": 19.3,
+          "estimated": false
+        },
+        {
+          "name": "Blueberries 200g",
+          "calories": 112,
+          "protein_g": 1.3,
+          "carbs_g": 29.3,
+          "fat_g": 0.8,
+          "estimated": true
+        },
+        {
+          "name": "Chipotle bowl (T1 standard)",
+          "calories": 865,
+          "protein_g": 75,
+          "carbs_g": 51.5,
+          "fat_g": 44.5,
+          "estimated": false
+        },
+        {
+          "name": "Fairlife Core Power Elite Chocolate (414 mL)",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false
+        },
+        {
+          "name": "RAW Protein Bar - Peanut Butter Fudge (60g)",
+          "calories": 260,
+          "protein_g": 21,
+          "carbs_g": 18,
+          "fat_g": 14,
+          "estimated": false
+        },
+        {
+          "name": "Oikos Pro 20g yogurt x2",
+          "calories": 280,
+          "protein_g": 40,
+          "carbs_g": 16,
+          "fat_g": 6,
+          "estimated": false
+        }
+      ],
+      "totals": {
+        "calories": 2171,
+        "protein_g": 221.1,
+        "carbs_g": 160.6,
+        "fat_g": 88.1
+      },
+      "vs_target": {
+        "calories": 171,
+        "protein_g": 21.1,
+        "carbs_g": 20.6,
+        "fat_g": 20.1
+      },
+      "day_provisional": false,
+      "score": 9.0,
+      "grade": "A-",
+      "burn": {
+        "steps": 8313,
+        "steps_source": "healthsync-sqlite",
+        "active_kcal": 537,
+        "basal_kcal": 2218,
+        "raw_basal_kcal": 2218,
+        "raw_total_kcal": 2755,
+        "total_kcal": 2755,
+        "exercise_min": 21,
+        "distance_m": 6000,
+        "sessions": [],
+        "projected": false,
+        "estimated": false,
+        "intraday": false,
+        "complete": true,
+        "sync_at": "2026-10-20T05:04:01+00:00",
+        "burn_note": "measured \u2014 HealthKit sync as of 12:04 AM"
+      },
+      "expenditure_score": 7.0,
+      "expenditure_grade": "C-",
+      "deficit_score": 5.8,
+      "deficit_grade": "D",
+      "deficit_kcal": 584,
+      "deficit_pct_bw_per_week": 0.57,
+      "day_score": 5.8,
+      "day_grade": "D"
+    },
+    {
+      "date": "2026-10-19",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "RAW bar",
+          "calories": 260,
+          "protein_g": 21,
+          "carbs_g": 18,
+          "fat_g": 14,
+          "estimated": false
+        },
+        {
+          "name": "Fairlife Core Power Elite shake",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false
+        },
+        {
+          "name": "Chipotle bowl (T1)",
+          "calories": 865,
+          "protein_g": 75,
+          "carbs_g": 51.5,
+          "fat_g": 44.5,
+          "estimated": false
+        },
+        {
+          "name": "Oikos Pro yogurt",
+          "calories": 140,
+          "protein_g": 20,
+          "carbs_g": 8,
+          "fat_g": 3,
+          "estimated": false
+        },
+        {
+          "name": "Oikos Pro yogurt",
+          "calories": 140,
+          "protein_g": 20,
+          "carbs_g": 8,
+          "fat_g": 3,
+          "estimated": false
+        },
+        {
+          "name": "Hot 'n Spicy McChicken + Diet Coke (McDonald's, 2:30 PM)",
+          "calories": 400,
+          "protein_g": 15,
+          "carbs_g": 40,
+          "fat_g": 22,
+          "estimated": true,
+          "source": "his report 2026-10-19 19:17; McDonald's published values"
+        },
+        {
+          "name": "Fairlife Core Power Elite shake",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false,
+          "source": "his correction 2026-10-20 01:16 \u2014 he did drink the second shake (removed earlier on a 'maybe')"
+        }
+      ],
+      "totals": {
+        "calories": 2265,
+        "protein_g": 235,
+        "carbs_g": 143.5,
+        "fat_g": 93.5
+      },
+      "vs_target": {
+        "calories": 265,
+        "protein_g": 35,
+        "carbs_g": 3.5,
+        "fat_g": 25.5
+      },
+      "day_provisional": false,
+      "score": 8.7,
+      "grade": "B+",
+      "burn": {
+        "steps": 14191,
+        "steps_source": "healthsync-sqlite",
+        "active_kcal": 926,
+        "basal_kcal": 2247,
+        "raw_basal_kcal": 2247,
+        "raw_total_kcal": 3173,
+        "total_kcal": 3173,
+        "exercise_min": 86,
+        "distance_m": 11000,
+        "sessions": [
+          {
+            "label": "Strength training (Apple Watch)",
+            "minutes": 23,
+            "kcal": 151
+          },
+          {
+            "label": "Walking",
+            "minutes": 30,
+            "kcal": 118
+          }
+        ],
+        "projected": false,
+        "estimated": false,
+        "intraday": false,
+        "complete": true,
+        "sync_at": "2026-10-22T05:16:03+00:00",
+        "burn_note": "measured \u2014 HealthKit sync as of 12:16 AM"
+      },
+      "expenditure_score": 9.7,
+      "expenditure_grade": "A+",
+      "deficit_score": 9.1,
+      "deficit_grade": "A-",
+      "deficit_kcal": 908,
+      "deficit_pct_bw_per_week": 0.88,
+      "day_score": 9.1,
+      "day_grade": "A-",
+      "integrity": {
+        "state": "FINAL_VERIFIED",
+        "is_quotable_as_fact": true,
+        "implied_coverage_hours": 25.06,
+        "failed_gates": [],
+        "failed_gate_details": [],
+        "b_med": 2152.0,
+        "evaluated_at": "2026-10-22T01:17:52-05:00"
+      }
+    },
+    {
+      "date": "2026-10-20",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Fairlife 2% milk (morning, ~1 cup)",
+          "calories": 130,
+          "protein_g": 13,
+          "carbs_g": 6,
+          "fat_g": 4.5,
+          "estimated": true
+        },
+        {
+          "name": "RAW bar (4:47 PM)",
+          "calories": 260,
+          "protein_g": 21,
+          "carbs_g": 18,
+          "fat_g": 14,
+          "estimated": false
+        },
+        {
+          "name": "Fairlife Core Power Elite shake (2:30 PM)",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false
+        },
+        {
+          "name": "Chipotle bowl T1 (half, earlier today)",
+          "calories": 433,
+          "protein_g": 37.5,
+          "carbs_g": 25.8,
+          "fat_g": 22.3,
+          "estimated": false
+        },
+        {
+          "name": "Chipotle bowl T1 (half, 8 PM)",
+          "calories": 433,
+          "protein_g": 37.5,
+          "carbs_g": 25.8,
+          "fat_g": 22.3,
+          "estimated": false
+        },
+        {
+          "name": "Oikos Pro yogurt x2 (8 PM)",
+          "calories": 280,
+          "protein_g": 40,
+          "carbs_g": 16,
+          "fat_g": 6,
+          "estimated": false
+        }
+      ],
+      "totals": {
+        "calories": 1766,
+        "protein_g": 191.0,
+        "carbs_g": 100.6,
+        "fat_g": 72.6
+      },
+      "vs_target": {
+        "calories": -234,
+        "protein_g": -9.0,
+        "carbs_g": -39.4,
+        "fat_g": 4.6
+      },
+      "score": 9.3,
+      "grade": "A",
+      "burn": {
+        "steps": 10200,
+        "steps_source": "healthsync-sqlite",
+        "active_kcal": 1234,
+        "basal_kcal": 2200,
+        "raw_basal_kcal": 2200,
+        "raw_total_kcal": 3434,
+        "total_kcal": 3434,
+        "exercise_min": 127,
+        "distance_m": 7000,
+        "sessions": [
+          {
+            "label": "Strength training (Apple Watch)",
+            "minutes": 72,
+            "kcal": 684
+          },
+          {
+            "label": "Walking",
+            "minutes": 32,
+            "kcal": 120
+          }
+        ],
+        "projected": false,
+        "estimated": false,
+        "intraday": false,
+        "complete": true,
+        "sync_at": "2026-10-22T06:17:47+00:00",
+        "burn_note": "measured \u2014 HealthKit sync as of 1:17 AM"
+      },
+      "expenditure_score": 10,
+      "expenditure_grade": "A+",
+      "deficit_score": 0.6,
+      "deficit_grade": "D",
+      "deficit_kcal": 1668,
+      "deficit_pct_bw_per_week": 1.63,
+      "day_score": 0.6,
+      "day_grade": "D",
+      "day_provisional": false,
+      "integrity": {
+        "state": "FINAL_VERIFIED",
+        "is_quotable_as_fact": true,
+        "implied_coverage_hours": 24.35,
+        "failed_gates": [],
+        "failed_gate_details": [],
+        "b_med": 2168.0,
+        "evaluated_at": "2026-10-22T01:17:47-05:00"
+      }
+    },
+    {
+      "date": "2026-10-21",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "RAW bar (1 PM)",
+          "calories": 260,
+          "protein_g": 21,
+          "carbs_g": 18,
+          "fat_g": 14,
+          "estimated": false
+        },
+        {
+          "name": "Fairlife Core Power Elite shake (2:45 PM)",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false
+        },
+        {
+          "name": "Dunkin Munchkins x4 - 3 glazed, 1 powdered (~5 PM)",
+          "calories": 275,
+          "protein_g": 4,
+          "carbs_g": 33,
+          "fat_g": 14,
+          "estimated": true
+        },
+        {
+          "name": "Chipotle bowl T1 (half, ~5 PM)",
+          "calories": 433,
+          "protein_g": 37.5,
+          "carbs_g": 25.8,
+          "fat_g": 22.3,
+          "estimated": false
+        },
+        {
+          "name": "Oikos Pro yogurt x2 (6:30 PM)",
+          "calories": 280,
+          "protein_g": 40,
+          "carbs_g": 16,
+          "fat_g": 6,
+          "estimated": false
+        },
+        {
+          "name": "Chipotle bowl T1 (half, 9:15 PM)",
+          "calories": 433,
+          "protein_g": 37.5,
+          "carbs_g": 25.8,
+          "fat_g": 22.3,
+          "estimated": false
+        },
+        {
+          "name": "Progresso New England Clam Chowder (whole 18.5 oz can, label)",
+          "calories": 380,
+          "protein_g": 10,
+          "carbs_g": 49,
+          "fat_g": 17,
+          "estimated": false
+        },
+        {
+          "name": "Fiber One Chewy Bar, Oats & Chocolate (12:34 AM)",
+          "calories": 140,
+          "protein_g": 2,
+          "carbs_g": 29,
+          "fat_g": 4,
+          "estimated": false
+        }
+      ],
+      "totals": {
+        "calories": 2431,
+        "protein_g": 194.0,
+        "carbs_g": 205.6,
+        "fat_g": 103.1
+      },
+      "vs_target": {
+        "calories": 431,
+        "protein_g": -6.0,
+        "carbs_g": 65.6,
+        "fat_g": 35.1
+      },
+      "score": 8.1,
+      "grade": "B-",
+      "burn": {
+        "steps": 12890,
+        "steps_source": "iphone-manual",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 1119,
+        "raw_total_kcal": 2049,
+        "total_kcal": null,
+        "exercise_min": 78,
+        "distance_m": 9000,
+        "sessions": [
+          {
+            "label": "Strength training (Apple Watch)",
+            "minutes": 28,
+            "kcal": 256
+          },
+          {
+            "label": "Walking",
+            "minutes": 40,
+            "kcal": 171
+          }
+        ],
+        "projected": false,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "sync_at": "2026-10-24T05:01:35+00:00",
+        "burn_note": "SYNC INCOMPLETE \u2014 partial Health Sync snapshot rejected by the integrity gate; burn blocked, not estimated",
+        "manual_overrides": {
+          "basal_kcal": 1184,
+          "active_kcal": 930,
+          "source": "iphone-manual",
+          "stamped_at": "2026-10-22T20:29:13-05:00"
+        },
+        "db_raw_untrusted": {
+          "basal_kcal": 1119,
+          "active_kcal": 930,
+          "total_kcal": 2049,
+          "steps": 12163,
+          "sync_at": "2026-10-24T05:01:35+00:00"
+        }
+      },
+      "expenditure_score": 6.9,
+      "expenditure_grade": "D",
+      "deficit_score": 0.0,
+      "deficit_grade": "D",
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_score": 0.0,
+      "day_grade": "D",
+      "day_provisional": true,
+      "integrity": {
+        "state": "CLOSED_INCOMPLETE_SYNC",
+        "is_quotable_as_fact": false,
+        "implied_coverage_hours": 13.01,
+        "failed_gates": [
+          "G1",
+          "G2"
+        ],
+        "failed_gate_details": [
+          "G1_BASAL_FLOOR (1184 < 1791)",
+          "G2_COVERAGE_HRS (13.01h < 20.0h)"
+        ],
+        "b_med": 2184.0,
+        "evaluated_at": "2026-10-24T00:01:35-05:00"
+      }
+    },
+    {
+      "date": "2026-10-22",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "RAW bar (12:30 PM)",
+          "calories": 260,
+          "protein_g": 21,
+          "carbs_g": 18,
+          "fat_g": 14,
+          "estimated": false
+        },
+        {
+          "name": "Fairlife Core Power Elite shake (2:45 PM)",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false
+        },
+        {
+          "name": "RAW bar (4:38 PM)",
+          "calories": 260,
+          "protein_g": 21,
+          "carbs_g": 18,
+          "fat_g": 14,
+          "estimated": false
+        },
+        {
+          "name": "Chipotle bowl T1, half (4:38 PM)",
+          "calories": 433,
+          "protein_g": 37.5,
+          "carbs_g": 25.8,
+          "fat_g": 22.3,
+          "estimated": false
+        },
+        {
+          "name": "Chipotle bowl T1, half (8:03 PM)",
+          "calories": 433,
+          "protein_g": 37.5,
+          "carbs_g": 25.8,
+          "fat_g": 22.3,
+          "estimated": false
+        },
+        {
+          "name": "Oikos Pro x2 (8:03 PM)",
+          "calories": 280,
+          "protein_g": 40,
+          "carbs_g": 16,
+          "fat_g": 6,
+          "estimated": false
+        },
+        {
+          "name": "Amy's Lentil Soup, 1 can (8:03 PM)",
+          "calories": 260,
+          "protein_g": 11,
+          "carbs_g": 38,
+          "fat_g": 7,
+          "estimated": true
+        }
+      ],
+      "totals": {
+        "calories": 2156,
+        "protein_g": 210.0,
+        "carbs_g": 150.6,
+        "fat_g": 89.1
+      },
+      "day_provisional": false,
+      "vs_target": {
+        "calories": 156,
+        "protein_g": 10.0,
+        "carbs_g": 10.6,
+        "fat_g": 21.1
+      },
+      "score": 9.0,
+      "grade": "A-",
+      "burn": {
+        "steps": 11193,
+        "steps_source": "healthsync-sqlite",
+        "active_kcal": 1071,
+        "basal_kcal": 2198,
+        "raw_basal_kcal": 2198,
+        "raw_total_kcal": 3269,
+        "total_kcal": 3269,
+        "exercise_min": 95,
+        "distance_m": 8000,
+        "sessions": [
+          {
+            "label": "Strength training (Apple Watch)",
+            "minutes": 49,
+            "kcal": 446
+          },
+          {
+            "label": "Walking",
+            "minutes": 30,
+            "kcal": 157
+          }
+        ],
+        "projected": false,
+        "estimated": false,
+        "intraday": false,
+        "complete": true,
+        "sync_at": "2026-10-24T05:02:02+00:00",
+        "burn_note": "measured \u2014 HealthKit sync as of 12:02 AM"
+      },
+      "integrity": {
+        "state": "FINAL_VERIFIED",
+        "is_quotable_as_fact": true,
+        "implied_coverage_hours": 24.15,
+        "failed_gates": [],
+        "failed_gate_details": [],
+        "b_med": 2184.0,
+        "evaluated_at": "2026-10-24T00:02:02-05:00"
+      },
+      "expenditure_score": 10,
+      "expenditure_grade": "A+",
+      "deficit_score": 10.0,
+      "deficit_grade": "A+",
+      "deficit_kcal": 1113,
+      "deficit_pct_bw_per_week": 1.08,
+      "day_score": 9.8,
+      "day_grade": "A+"
+    },
+    {
+      "date": "2026-10-23",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [],
+      "note": "UNTRACKED \u2014 written off at Anwar's direction 2026-10-25 (birthday: dinner w/ Mariam in Skokie + Aba birthday dinner, deliberately not logged). Do not resurface as an open day.",
+      "written_off": true
+    },
+    {
+      "date": "2026-10-25",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Magic Spoon Cocoa 107g (75g + 32g) + Fairlife 2% milk 450g (320g + 130g)",
+          "time": "13:36",
+          "calories": 630,
+          "protein_g": 62.0,
+          "carbs_g": 54.6,
+          "fat_g": 28.7,
+          "estimated": false,
+          "note": "Locked label math: Magic Spoon Cocoa 140/13P/15C/7F per 37g scaled to 107g = 405/37.6/43.4/20.2; Fairlife 2% 120/13P/6C/4.5F per 240g scaled to 450g = 225/24.4/11.3/8.4."
+        },
+        {
+          "name": "Chipotle T1 bowl (bowl only, no tortilla)",
+          "time": "23:37",
+          "calories": 865,
+          "protein_g": 75,
+          "carbs_g": 51.5,
+          "fat_g": 44.5,
+          "estimated": false,
+          "note": "Locked template exact values."
+        },
+        {
+          "name": "RAW Protein Bar, Peanut Butter Fudge",
+          "time": "23:37",
+          "calories": 260,
+          "protein_g": 21,
+          "carbs_g": 18,
+          "fat_g": 14,
+          "estimated": false,
+          "note": "Locked template exact values."
+        },
+        {
+          "name": "Amy's Lentil Soup, 1 can",
+          "time": "23:37",
+          "calories": 260,
+          "protein_g": 11,
+          "carbs_g": 38,
+          "fat_g": 7,
+          "estimated": true,
+          "note": "Per prior log 2026-10-22."
+        },
+        {
+          "name": "Diet Coke",
+          "time": "23:37",
+          "calories": 0,
+          "protein_g": 0,
+          "carbs_g": 0,
+          "fat_g": 0,
+          "estimated": false
+        },
+        {
+          "name": "Fairlife Core Power Elite shake",
+          "time": "23:37",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false,
+          "note": "Correction 00:04 Oct 26: his 'Fairlife milk' with the Chipotle was the Core Power Elite shake. Locked template values. The morning's weighed milk (320g+130g) stays in breakfast only."
+        }
+      ],
+      "totals": {
+        "calories": 2245,
+        "protein_g": 211.0,
+        "carbs_g": 171.1,
+        "fat_g": 97.7
+      },
+      "vs_target": {
+        "calories": 245,
+        "protein_g": 11.0,
+        "carbs_g": 31.1,
+        "fat_g": 29.7
+      },
+      "score": 8.6,
+      "grade": "B",
+      "integrity": {
+        "state": "FINAL_MANUAL_RECONCILED",
+        "is_quotable_as_fact": true,
+        "implied_coverage_hours": 24.34,
+        "failed_gates": [],
+        "failed_gate_details": [],
+        "b_med": 2186.0,
+        "evaluated_at": "2026-10-26T00:49:54-05:00"
+      },
+      "burn": {
+        "steps": 13019,
+        "steps_source": "iphone-manual",
+        "active_kcal": 762,
+        "basal_kcal": 2217,
+        "raw_basal_kcal": 2217,
+        "raw_total_kcal": 2979,
+        "total_kcal": 2979,
+        "exercise_min": 42,
+        "distance_m": 9000,
+        "sessions": [
+          {
+            "label": "Walking",
+            "minutes": 30,
+            "kcal": 142
+          }
+        ],
+        "projected": false,
+        "estimated": false,
+        "intraday": false,
+        "complete": true,
+        "sync_at": "2026-10-26T05:49:54+00:00",
+        "burn_note": "manual \u2014 his iPhone values (iphone-manual); the partial DB snapshot is superseded",
+        "manual_overrides": {
+          "basal_kcal": 2217,
+          "active_kcal": 762,
+          "total_kcal": 2979,
+          "source": "iphone-manual",
+          "stamped_at": "2026-10-26T00:49:52-05:00"
+        }
+      },
+      "deficit_kcal": 734,
+      "deficit_pct_bw_per_week": 0.72,
+      "day_provisional": false,
+      "expenditure_score": 8.4,
+      "expenditure_grade": "B",
+      "deficit_score": 7.3,
+      "deficit_grade": "C",
+      "day_score": 7.3,
+      "day_grade": "C"
+    },
+    {
+      "date": "2026-10-26",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Magic Spoon Cocoa 73g + Fairlife 2% milk 305g",
+          "calories": 429,
+          "protein_g": 42,
+          "carbs_g": 37,
+          "fat_g": 19.5,
+          "estimated": false,
+          "note": "weighed; logged 13:06"
+        },
+        {
+          "name": "Frosted sugar cookie (Walmart) x1",
+          "calories": 150,
+          "protein_g": 1,
+          "carbs_g": 24,
+          "fat_g": 6,
+          "estimated": false,
+          "note": "label photo; logged 15:10"
+        },
+        {
+          "name": "Chipotle bowl (template T1)",
+          "calories": 865,
+          "protein_g": 75,
+          "carbs_g": 51.5,
+          "fat_g": 44.5,
+          "estimated": false,
+          "note": "locked template; logged 21:38"
+        },
+        {
+          "name": "Core Power Elite shake",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false,
+          "note": "logged 21:38"
+        },
+        {
+          "name": "Oikos Pro yogurt x2",
+          "calories": 280,
+          "protein_g": 40,
+          "carbs_g": 16,
+          "fat_g": 6,
+          "estimated": true,
+          "note": "template 140/20 each; carbs/fat estimated; logged 21:38"
+        },
+        {
+          "name": "Frosted sugar cookie (Walmart) x1",
+          "calories": 150,
+          "protein_g": 1,
+          "carbs_g": 24,
+          "fat_g": 6,
+          "estimated": false,
+          "note": "second cookie; label values; logged 21:38"
+        }
+      ],
+      "totals": {
+        "calories": 2104,
+        "protein_g": 201,
+        "carbs_g": 161.5,
+        "fat_g": 85.5
+      },
+      "vs_target": {
+        "calories": 104,
+        "protein_g": 1,
+        "carbs_g": 21.5,
+        "fat_g": 17.5
+      },
+      "score": 9.2,
+      "grade": "A-",
+      "burn": {
+        "steps": 12383,
+        "steps_source": "healthsync-sqlite",
+        "active_kcal": 818,
+        "basal_kcal": 2188,
+        "raw_basal_kcal": 2188,
+        "raw_total_kcal": 3006,
+        "total_kcal": 3006,
+        "exercise_min": 71,
+        "distance_m": 9000,
+        "sessions": [
+          {
+            "label": "Strength training (Apple Watch)",
+            "minutes": 22,
+            "kcal": 124
+          },
+          {
+            "label": "Walking",
+            "minutes": 34,
+            "kcal": 194
+          }
+        ],
+        "projected": false,
+        "estimated": false,
+        "intraday": false,
+        "complete": true,
+        "sync_at": "2026-10-29T05:04:10+00:00",
+        "burn_note": "measured \u2014 HealthKit sync as of 12:04 AM"
+      },
+      "integrity": {
+        "state": "FINAL_VERIFIED",
+        "is_quotable_as_fact": true,
+        "implied_coverage_hours": 23.96,
+        "failed_gates": [],
+        "failed_gate_details": [],
+        "b_med": 2192.0,
+        "evaluated_at": "2026-10-29T00:04:10-05:00"
+      },
+      "expenditure_score": 9.7,
+      "expenditure_grade": "A+",
+      "deficit_score": 9.0,
+      "deficit_grade": "A-",
+      "deficit_kcal": 902,
+      "deficit_pct_bw_per_week": 0.88,
+      "day_score": 9.0,
+      "day_grade": "A-",
+      "day_provisional": false
+    },
+    {
+      "date": "2026-10-27",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Magic Spoon Cocoa 80g + Fairlife 2% milk 320g",
+          "calories": 463,
+          "protein_g": 45,
+          "carbs_g": 40.5,
+          "fat_g": 21,
+          "estimated": false,
+          "note": "weighed; logged 11:11"
+        },
+        {
+          "name": "Oreo cookies x6",
+          "calories": 320,
+          "protein_g": 3,
+          "carbs_g": 42,
+          "fat_g": 14,
+          "estimated": true,
+          "note": "logged 16:20; eaten 14:45"
+        },
+        {
+          "name": "Core Power Elite shake",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false,
+          "note": "locked template; logged 16:20"
+        },
+        {
+          "name": "Chipotle bowl (template T1)",
+          "calories": 865,
+          "protein_g": 75,
+          "carbs_g": 51.5,
+          "fat_g": 44.5,
+          "estimated": false,
+          "note": "locked template; finished ~20:05"
+        },
+        {
+          "name": "Fage Total 2% yogurt, 1/4 tub (~227g)",
+          "calories": 150,
+          "protein_g": 21,
+          "carbs_g": 6,
+          "fat_g": 4.5,
+          "estimated": false,
+          "note": "tub = 5 servings (label: 120 kcal / 17g protein per 6oz serving); ate 1/4 of tub = 1.25 servings"
+        },
+        {
+          "name": "Core Power Elite shake",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false,
+          "note": "locked template; logged 21:56"
+        }
+      ],
+      "totals": {
+        "calories": 2258,
+        "protein_g": 228,
+        "carbs_g": 158.0,
+        "fat_g": 91.0
+      },
+      "vs_target": {
+        "calories": 258,
+        "protein_g": 28,
+        "carbs_g": 18.0,
+        "fat_g": 23.0
+      },
+      "score": 8.8,
+      "grade": "B+",
+      "burn": {
+        "steps": 12466,
+        "steps_source": "healthsync-sqlite",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 1280,
+        "raw_total_kcal": 2448,
+        "total_kcal": null,
+        "exercise_min": 106,
+        "distance_m": 9000,
+        "sessions": [
+          {
+            "label": "Strength training (Apple Watch)",
+            "minutes": 59,
+            "kcal": 465
+          },
+          {
+            "label": "Walking",
+            "minutes": 27,
+            "kcal": 163
+          }
+        ],
+        "projected": false,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "sync_at": "2026-10-30T14:51:59+00:00",
+        "burn_note": "SYNC INCOMPLETE \u2014 partial Health Sync snapshot rejected by the integrity gate; burn blocked, not estimated",
+        "db_raw_untrusted": {
+          "basal_kcal": 1280,
+          "active_kcal": 1168,
+          "total_kcal": 2448,
+          "steps": 12466,
+          "sync_at": "2026-10-30T14:51:59+00:00"
+        }
+      },
+      "integrity": {
+        "state": "CLOSED_INCOMPLETE_SYNC",
+        "is_quotable_as_fact": false,
+        "implied_coverage_hours": 14.04,
+        "failed_gates": [
+          "G1",
+          "G2"
+        ],
+        "failed_gate_details": [
+          "G1_BASAL_FLOOR (1280 < 1794)",
+          "G2_COVERAGE_HRS (14.04h < 20.0h)"
+        ],
+        "b_med": 2188.0,
+        "evaluated_at": "2026-10-31T00:02:18-05:00"
+      },
+      "expenditure_score": 8.6,
+      "expenditure_grade": "B",
+      "deficit_score": 0.0,
+      "deficit_grade": "D",
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_score": 0.0,
+      "day_grade": "D",
+      "day_provisional": true
+    },
+    {
+      "date": "2026-10-28",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Magic Spoon Cocoa 76g + Fairlife 2% milk 302g",
+          "calories": 439,
+          "protein_g": 43,
+          "carbs_g": 38,
+          "fat_g": 20,
+          "estimated": false,
+          "note": "weighed; logged 11:56"
+        },
+        {
+          "name": "Starbucks Coffee & Protein Classic Caffe 1/2 bottle + Fairlife Core Power Elite (full)",
+          "calories": 300,
+          "protein_g": 53,
+          "carbs_g": 15,
+          "fat_g": 5,
+          "estimated": false,
+          "note": "14:45; label-verified half bottle 70 kcal/11g P (full bottle 140/22 per his photo); Fairlife corrected half->full at his word 18:14"
+        },
+        {
+          "name": "Chipotle bowl (template T1)",
+          "calories": 865,
+          "protein_g": 75,
+          "carbs_g": 51.5,
+          "fat_g": 44.5,
+          "estimated": false,
+          "note": "locked template; reported 00:48 Oct 29"
+        },
+        {
+          "name": "Core Power Elite shake",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false,
+          "note": "locked template; reported 00:48 Oct 29"
+        },
+        {
+          "name": "Blueberries (~1.5 cups, estimate)",
+          "calories": 126,
+          "protein_g": 1.6,
+          "carbs_g": 32,
+          "fat_g": 0.7,
+          "estimated": true,
+          "note": "his words: 'a lot, didn't track' \u2014 estimate logged as ~1.5 cups"
+        },
+        {
+          "name": "Fage Total 2% yogurt, 1/4 tub (~227g)",
+          "calories": 150,
+          "protein_g": 21,
+          "carbs_g": 6,
+          "fat_g": 4.5,
+          "estimated": false,
+          "note": "same portion as Oct 27; reported 00:48 Oct 29"
+        }
+      ],
+      "totals": {
+        "calories": 2110,
+        "protein_g": 235.6,
+        "carbs_g": 151.5,
+        "fat_g": 78.2
+      },
+      "vs_target": {
+        "calories": 110,
+        "protein_g": 35.6,
+        "carbs_g": 11.5,
+        "fat_g": 10.2
+      },
+      "score": 9.5,
+      "grade": "A",
+      "burn": {
+        "steps": 13140,
+        "steps_source": "healthsync-sqlite",
+        "active_kcal": 1190,
+        "basal_kcal": 2222,
+        "raw_basal_kcal": 2222,
+        "raw_total_kcal": 3412,
+        "total_kcal": 3412,
+        "exercise_min": 129,
+        "distance_m": 10000,
+        "sessions": [
+          {
+            "label": "Strength training (Apple Watch)",
+            "minutes": 78,
+            "kcal": 491
+          },
+          {
+            "label": "Walking",
+            "minutes": 30,
+            "kcal": 161
+          }
+        ],
+        "projected": false,
+        "estimated": false,
+        "intraday": false,
+        "complete": true,
+        "sync_at": "2026-10-30T05:02:12+00:00",
+        "burn_note": "measured \u2014 HealthKit sync as of 12:02 AM"
+      },
+      "integrity": {
+        "state": "FINAL_VERIFIED",
+        "is_quotable_as_fact": true,
+        "implied_coverage_hours": 24.32,
+        "failed_gates": [],
+        "failed_gate_details": [],
+        "b_med": 2193.0,
+        "evaluated_at": "2026-10-30T00:02:12-05:00"
+      },
+      "deficit_kcal": 1302,
+      "deficit_pct_bw_per_week": 1.27,
+      "day_provisional": false,
+      "expenditure_score": 10,
+      "expenditure_grade": "A+",
+      "deficit_score": 8.0,
+      "deficit_grade": "B-",
+      "day_score": 8.0,
+      "day_grade": "B-"
+    },
+    {
+      "date": "2026-10-29",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Fairlife Core Power Elite shake",
+          "calories": 230,
+          "protein_g": 42,
+          "carbs_g": 9,
+          "fat_g": 3.5,
+          "estimated": false,
+          "note": "reported 21:17 from work"
+        },
+        {
+          "name": "Chipotle bowl (T1)",
+          "calories": 865,
+          "protein_g": 75,
+          "carbs_g": 51.5,
+          "fat_g": 44.5,
+          "estimated": false,
+          "note": "locked T1 template; reported 21:17"
+        },
+        {
+          "name": "Fage Total 2% yogurt, 1/2 tub (~454g)",
+          "calories": 300,
+          "protein_g": 42,
+          "carbs_g": 12,
+          "fat_g": 9,
+          "estimated": true,
+          "note": "half tub = 2x the 1/4-tub template (150/21); reported 21:17"
+        },
+        {
+          "calories": 84,
+          "protein_g": 1.1,
+          "carbs_g": 21.4,
+          "fat_g": 0.5,
+          "logged": "reported-late",
+          "name": "Blueberries, 1 cup (reported 21:56, forgotten earlier)"
+        }
+      ],
+      "totals": {
+        "calories": 1479,
+        "protein_g": 160.1,
+        "carbs_g": 93.9,
+        "fat_g": 57.5
+      },
+      "vs_target": {
+        "calories": -521,
+        "protein_g": -39.9,
+        "carbs_g": -46.1,
+        "fat_g": -10.5
+      },
+      "score": 8.6,
+      "grade": "B",
+      "burn": {
+        "steps": 9612,
+        "steps_source": "healthsync-sqlite",
+        "active_kcal": 1143,
+        "basal_kcal": 2183,
+        "raw_basal_kcal": 2183,
+        "raw_total_kcal": 3326,
+        "total_kcal": 3326,
+        "exercise_min": 104,
+        "distance_m": 7000,
+        "sessions": [
+          {
+            "label": "Strength training (Apple Watch)",
+            "minutes": 51,
+            "kcal": 498
+          },
+          {
+            "label": "Walking",
+            "minutes": 34,
+            "kcal": 214
+          }
+        ],
+        "projected": false,
+        "estimated": false,
+        "intraday": false,
+        "complete": true,
+        "sync_at": "2026-10-31T05:02:30+00:00",
+        "burn_note": "measured \u2014 HealthKit sync as of 12:02 AM"
+      },
+      "integrity": {
+        "state": "FINAL_VERIFIED",
+        "is_quotable_as_fact": true,
+        "implied_coverage_hours": 23.83,
+        "failed_gates": [],
+        "failed_gate_details": [],
+        "b_med": 2199.0,
+        "evaluated_at": "2026-10-31T00:02:31-05:00"
+      },
+      "expenditure_score": 9.8,
+      "expenditure_grade": "A+",
+      "deficit_score": 0.0,
+      "deficit_grade": "D",
+      "deficit_kcal": 1847,
+      "deficit_pct_bw_per_week": 1.8,
+      "day_score": 0.0,
+      "day_grade": "D",
+      "day_provisional": false
+    },
+    {
+      "date": "2026-10-30",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Magic Spoon Cocoa 72g + Fairlife 2% milk 310g",
+          "calories": 427,
+          "protein_g": 42,
+          "carbs_g": 37,
+          "fat_g": 19,
+          "estimated": false,
+          "note": "weighed; logged 11:42"
+        },
+        {
+          "name": "Magic Spoon Cocoa 56g + Fairlife 2% milk 244g (second bowl)",
+          "calories": 334,
+          "protein_g": 33,
+          "carbs_g": 29,
+          "fat_g": 15,
+          "estimated": false,
+          "note": "weighed; logged 11:47; milk logged as 2% same as first bowl"
+        }
+      ],
+      "totals": {
+        "calories": 761,
+        "protein_g": 75,
+        "carbs_g": 66,
+        "fat_g": 34.0
+      },
+      "vs_target": {
+        "calories": -1239,
+        "protein_g": -125,
+        "carbs_g": -74,
+        "fat_g": -34.0
+      },
+      "score": 6.4,
+      "grade": "D",
+      "burn": {
+        "steps": 2494,
+        "steps_source": "healthsync-sqlite",
+        "active_kcal": 287,
+        "basal_kcal": 2097,
+        "raw_basal_kcal": 2097,
+        "raw_total_kcal": 2384,
+        "total_kcal": 2384,
+        "exercise_min": 7,
+        "distance_m": 1000,
+        "sessions": [],
+        "projected": false,
+        "estimated": false,
+        "intraday": false,
+        "complete": true,
+        "sync_at": "2026-11-01T05:05:09+00:00",
+        "burn_note": "measured \u2014 HealthKit sync as of 12:05 AM"
+      },
+      "integrity": {
+        "state": "FINAL_VERIFIED",
+        "is_quotable_as_fact": true,
+        "implied_coverage_hours": 22.89,
+        "failed_gates": [],
+        "failed_gate_details": [],
+        "b_med": 2199.0,
+        "evaluated_at": "2026-11-01T00:05:09-05:00"
+      },
+      "deficit_kcal": 1623,
+      "deficit_pct_bw_per_week": 1.58,
+      "day_provisional": false,
+      "expenditure_score": 3.5,
+      "expenditure_grade": "D",
+      "deficit_score": 1.5,
+      "deficit_grade": "D",
+      "day_score": 1.5,
+      "day_grade": "D"
+    },
+    {
+      "date": "2026-10-31",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [],
+      "totals": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0.0
+      },
+      "burn": {
+        "steps": 3876,
+        "steps_source": "healthsync-sqlite",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 1608,
+        "raw_total_kcal": 2400,
+        "total_kcal": null,
+        "exercise_min": 74,
+        "distance_m": 2000,
+        "sessions": [
+          {
+            "label": "Strength training (Apple Watch)",
+            "minutes": 65,
+            "kcal": 664
+          }
+        ],
+        "projected": false,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "sync_at": "2026-11-01T05:01:15+00:00",
+        "burn_note": "SYNC INCOMPLETE \u2014 partial Health Sync snapshot rejected by the integrity gate; burn blocked, not estimated",
+        "db_raw_untrusted": {
+          "basal_kcal": 1608,
+          "active_kcal": 792,
+          "total_kcal": 2400,
+          "steps": 3876,
+          "sync_at": "2026-11-01T05:01:15+00:00"
+        }
+      },
+      "integrity": {
+        "state": "CLOSED_INCOMPLETE_SYNC",
+        "is_quotable_as_fact": false,
+        "implied_coverage_hours": 17.55,
+        "failed_gates": [
+          "G1",
+          "G2"
+        ],
+        "failed_gate_details": [
+          "G1_BASAL_FLOOR (1608 < 1803)",
+          "G2_COVERAGE_HRS (17.55h < 20.0h)"
+        ],
+        "b_med": 2199.0,
+        "evaluated_at": "2026-11-01T00:06:06-05:00"
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true,
+      "notes": "Created by nightly-health-tracker-refresh 2026-11-01: no food was logged for 2026-10-31 anywhere (Halloween; sisters staying, Aleksa's party) \u2014 totals are logged totals (0), not an intake claim. Burn is BLOCKED (CLOSED_INCOMPLETE_SYNC, G1/G2 failed, 17.55h coverage): the raw snapshot (3,876 steps / 792 active + 1,608 basal = 2,400 / 74 exercise min / strength 65 min) is quarantined in burn.db_raw_untrusted and must not be quoted as the day's burn or deficit. A full-day revision may land on a later night (Oct 28-30 pattern)."
+    },
+    {
+      "date": "2026-11-01",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [],
+      "totals": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0.0
+      },
+      "burn": {
+        "steps": 9909,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 2105.53,
+        "raw_total_kcal": 2677.13,
+        "total_kcal": null,
+        "exercise_min": 53,
+        "distance_m": 7926.29,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-02 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-01 when the iPhone is online in Muse; a later nightly run can finalize this day (Oct 28-30 pattern).",
+        "db_raw_untrusted": {
+          "basal_kcal": 2105.53,
+          "active_kcal": 571.6,
+          "total_kcal": 2677.13,
+          "steps": 9909
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true,
+      "notes": "Created by nightly-health-tracker-refresh 2026-11-02: no food was logged for 2026-11-01 anywhere (work day 15:00-23:30, sisters departing) - totals are logged totals (0), not an intake claim. Burn is PRELIMINARY because the iPhone backfill failed (offline); the near-complete server copy (9,909 steps / 571.6 active + 2,105.53 basal = 2,677.13 / 53 exercise min, 1 missing interval 23:00-23:30) is quarantined, not quoted as the day's burn or deficit."
+    },
+    {
+      "date": "2026-11-02",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [],
+      "totals": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0.0
+      },
+      "burn": {
+        "steps": 4286,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 1956.09,
+        "raw_total_kcal": 2292.03,
+        "total_kcal": null,
+        "exercise_min": 7,
+        "distance_m": 3316.32,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-03 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-02 when the iPhone is online in Muse; a later nightly run can finalize this day (Oct 28-30 pattern).",
+        "db_raw_untrusted": {
+          "basal_kcal": 1956.09,
+          "active_kcal": 335.93,
+          "total_kcal": 2292.03,
+          "steps": 4286
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true,
+      "notes": "Created by nightly-health-tracker-refresh 2026-11-03: no food was logged for 2026-11-02 anywhere (work day 15:00-23:30) - totals are logged totals (0), not an intake claim. Burn is PRELIMINARY because the iPhone backfill failed (offline, second consecutive night); the server copy (4,286 steps / 335.93 active + 1,956.09 basal = 2,292.03 / 7 exercise min, 3 missing intervals 16:00-16:30, 22:00-22:30, 22:30-23:00) is quarantined, not quoted as the day's burn or deficit."
+    },
+    {
+      "date": "2026-11-04",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [],
+      "totals": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0.0
+      },
+      "burn": {
+        "steps": 5457,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 2042.77,
+        "raw_total_kcal": 2469.4,
+        "total_kcal": null,
+        "exercise_min": 15,
+        "distance_m": 4408.34,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-05 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-04 when the iPhone is online in Muse; a later nightly run can finalize this day (Oct 28-30 pattern).",
+        "db_raw_untrusted": {
+          "basal_kcal": 2042.77,
+          "active_kcal": 426.63,
+          "total_kcal": 2469.4,
+          "steps": 5457
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true,
+      "notes": "Created by nightly-health-tracker-refresh 2026-11-05: no food was logged for 2026-11-04 anywhere (work day 15:00-23:30) - totals are logged totals (0), not an intake claim. Burn is PRELIMINARY because the iPhone backfill failed (offline); the server copy (5,457 steps / 426.63 active + 2,042.77 basal = 2,469.40 / 15 exercise min, 2 missing intervals 21:30-22:00, 22:30-23:00) is quarantined, not quoted as the day's burn or deficit."
+    },
+    {
+      "date": "2026-11-05",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [],
+      "totals": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0.0
+      },
+      "burn": {
+        "steps": 6966,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 2081.14,
+        "raw_total_kcal": 2537.9,
+        "total_kcal": null,
+        "exercise_min": 15,
+        "distance_m": 5979.58,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-06 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-05 when the iPhone is online in Muse; a later nightly run can finalize this day.",
+        "db_raw_untrusted": {
+          "basal_kcal": 2081.14,
+          "active_kcal": 456.76,
+          "total_kcal": 2537.9,
+          "steps": 6966
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true,
+      "notes": "Created by nightly-health-tracker-refresh 2026-11-06: no food was logged for 2026-11-05 in nutrition-log.json - totals are logged totals (0), not an intake claim. Burn is PRELIMINARY because the iPhone backfill failed (offline); the server copy (6,966 steps / 456.76 active + 2,081.14 basal = 2,537.90 / 15 exercise min, 1 missing interval 22:30-23:00) is quarantined, not quoted as the day's burn or deficit."
+    },
+    {
+      "date": "2026-11-06",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [],
+      "totals": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0.0
+      },
+      "burn": {
+        "steps": 3365,
+        "steps_source": "healthkit-server-synced (stale - backfill failed, coverage incomplete)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 1401.32,
+        "raw_total_kcal": 1463.46,
+        "total_kcal": null,
+        "exercise_min": 7,
+        "distance_m": 2516.99,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-07 (iPhone offline, node_live_connection_required) and server coverage is incomplete (9 missing evening intervals); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-06 when the iPhone is online in Muse; a later nightly run can finalize this day.",
+        "db_raw_untrusted": {
+          "basal_kcal": 1401.32,
+          "active_kcal": 62.14,
+          "total_kcal": 1463.46,
+          "steps": 3365
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true,
+      "notes": "Created by nightly-health-tracker-refresh 2026-11-07: no food was logged for 2026-11-06 in nutrition-log.json - totals are logged totals (0), not an intake claim. Burn is PRELIMINARY because the iPhone backfill failed (offline) and the server copy is incomplete (3,365 steps / 62.14 active + 1,401.32 basal = 1,463.46 partial / 7 exercise min, 9 missing intervals in the evening) - quarantined, not quoted as the day's burn or deficit."
+    },
+    {
+      "date": "2026-11-07",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [],
+      "totals": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0.0
+      },
+      "burn": {
+        "steps": 1714,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 1840.67,
+        "raw_total_kcal": 1957.31,
+        "total_kcal": null,
+        "exercise_min": 5,
+        "distance_m": 1326.07,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-08 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-07 when the iPhone is online in Muse; a later nightly run can finalize this day.",
+        "db_raw_untrusted": {
+          "basal_kcal": 1840.67,
+          "active_kcal": 116.64,
+          "total_kcal": 1957.31,
+          "steps": 1714
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true,
+      "notes": "Created by nightly-health-tracker-refresh 2026-11-08: no food was logged for 2026-11-07 in nutrition-log.json - totals are logged totals (0), not an intake claim. Burn is PRELIMINARY because the iPhone backfill failed (offline); the server copy (1,714 steps / 116.64 active + 1,840.67 basal = 1,957.31 / 5 exercise min, 3 missing intervals 17:00-17:30, 21:30-22:00, 23:30-24:00) is quarantined, not quoted as the day's burn or deficit."
+    },
+    {
+      "date": "2026-11-08",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [],
+      "totals": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0.0
+      },
+      "burn": {
+        "steps": 4672,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 1663.1,
+        "raw_total_kcal": 1919.28,
+        "total_kcal": null,
+        "exercise_min": 12,
+        "distance_m": 3677.97,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-09 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-08 when the iPhone is online in Muse; a later nightly run can finalize this day.",
+        "db_raw_untrusted": {
+          "basal_kcal": 1663.1,
+          "active_kcal": 256.18,
+          "total_kcal": 1919.28,
+          "steps": 4672
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true,
+      "notes": "Created by nightly-health-tracker-refresh 2026-11-09: no food was logged for 2026-11-08 in nutrition-log.json - totals are logged totals (0), not an intake claim. Burn is PRELIMINARY because the iPhone backfill failed (offline); the server copy (4,672 steps / 256.18 active + 1,663.10 basal = 1,919.28 / 12 exercise min, 8 missing intervals 14:00-14:30, 15:00-15:30, 16:00-16:30, 20:30-21:00, 21:30-22:00, 22:00-22:30, 22:30-23:00, 23:00-23:30) is quarantined, not quoted as the day's burn or deficit."
+    },
+    {
+      "date": "2026-11-09",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [],
+      "totals": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0.0
+      },
+      "burn": {
+        "steps": 13206,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 2108.59,
+        "raw_total_kcal": 2827.49,
+        "total_kcal": null,
+        "exercise_min": 49,
+        "distance_m": 10207.92,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-10 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-09 when the iPhone is online in Muse; a later nightly run can finalize this day.",
+        "db_raw_untrusted": {
+          "basal_kcal": 2108.59,
+          "active_kcal": 718.9,
+          "total_kcal": 2827.49,
+          "steps": 13206
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true,
+      "notes": "Created by nightly-health-tracker-refresh 2026-11-10: no 2026-11-09 entry existed in nutrition-log.json and day_facts.py returned no stored record - totals are logged totals (0), NOT an intake claim. NUTRITION-LOG.md reports food for this day (detailed section ~184g protein: Magic Spoon breakfast two bowls, full Chipotle T1 in halves, 2x Fairlife shakes, Celsius; plus a separate Lea-only ~28g section) claiming it was already in nutrition-log.json, but it was not, and the day's notes conflict (~184g vs ~228g), so intake was NOT reconstructed here - reconciliation flagged for the main agent. Burn is PRELIMINARY because the iPhone backfill failed (offline); the server copy (13,206 steps / 718.90 active + 2,108.59 basal = 2,827.49 / 49 exercise min, 2 missing intervals 16:30-17:00, 23:30-24:00) is quarantined, not quoted as the day's burn or deficit."
+    },
+    {
+      "date": "2026-11-10",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [],
+      "totals": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0.0
+      },
+      "burn": {
+        "steps": 5716,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 2034.02,
+        "raw_total_kcal": 2465.07,
+        "total_kcal": null,
+        "exercise_min": 31,
+        "distance_m": 4984.98,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-11 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-10 when the iPhone is online in Muse; a later nightly run can finalize this day.",
+        "db_raw_untrusted": {
+          "basal_kcal": 2034.02,
+          "active_kcal": 431.05,
+          "total_kcal": 2465.07,
+          "steps": 5716
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true,
+      "notes": "Created by nightly-health-tracker-refresh 2026-11-11: no 2026-11-10 entry existed in nutrition-log.json, day_facts.py returned no stored record, and NUTRITION-LOG.md has no 2026-11-10 section - totals are logged totals (0), NOT an intake claim. Burn is PRELIMINARY because the iPhone backfill failed (offline); the server copy (5,716 steps / 431.05 active + 2,034.02 basal = 2,465.07 / 31 exercise min, 2 missing intervals 16:30-17:00, 22:00-22:30) is quarantined, not quoted as the day's burn or deficit."
+    },
+    {
+      "date": "2026-11-11",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [],
+      "totals": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0.0
+      },
+      "burn": {
+        "steps": 3625,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 1464.58,
+        "raw_total_kcal": 1692.94,
+        "total_kcal": null,
+        "exercise_min": 23,
+        "distance_m": 2919.74,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-12 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-11 when the iPhone is online in Muse; a later nightly run can finalize this day.",
+        "db_raw_untrusted": {
+          "basal_kcal": 1464.58,
+          "active_kcal": 228.37,
+          "total_kcal": 1692.94,
+          "steps": 3625
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true,
+      "notes": "Created by nightly-health-tracker-refresh 2026-11-12: no 2026-11-11 entry existed in nutrition-log.json and day_facts.py returned no stored record; NUTRITION-LOG.md has a 2026-11-11 section reporting only a Dunkin visit with items unreported (~0g confirmed) - totals are logged totals (0), NOT an intake claim. Burn is PRELIMINARY because the iPhone backfill failed (offline); the server copy (3,625 steps / 228.37 active + 1,464.58 basal = 1,692.94 / 23 exercise min, 8 missing intervals 13:00-13:30, 17:30-18:00, 18:00-18:30, 19:00-19:30, 20:00-20:30, 21:00-21:30, 23:00-23:30, 23:30-24:00) is quarantined, not quoted as the day's burn or deficit."
+    },
+    {
+      "date": "2026-11-12",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [],
+      "totals": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0.0
+      },
+      "burn": {
+        "steps": 5603,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 1841.92,
+        "raw_total_kcal": 2218.54,
+        "total_kcal": null,
+        "exercise_min": 20,
+        "distance_m": 4385.69,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-13 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-12 when the iPhone is online in Muse; a later nightly run can finalize this day.",
+        "db_raw_untrusted": {
+          "basal_kcal": 1841.92,
+          "active_kcal": 376.62,
+          "total_kcal": 2218.54,
+          "steps": 5603
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true,
+      "notes": "Created by nightly-health-tracker-refresh 2026-11-13: no 2026-11-12 entry existed in nutrition-log.json, day_facts.py returned no stored record, and NUTRITION-LOG.md has no 2026-11-12 section - totals are logged totals (0), NOT an intake claim. Burn is PRELIMINARY because the iPhone backfill failed (offline); the server copy (5,603 steps / 376.62 active + 1,841.92 basal = 2,218.54 / 20 exercise min, 4 missing intervals 14:00-14:30, 15:00-15:30, 16:30-17:00, 22:00-22:30) is quarantined, not quoted as the day's burn or deficit."
+    },
+    {
+      "date": "2026-11-13",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [],
+      "totals": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0.0
+      },
+      "burn": {
+        "steps": 2683,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 1836.03,
+        "raw_total_kcal": 2095.73,
+        "total_kcal": null,
+        "exercise_min": 14,
+        "distance_m": 2145.8,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-14 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-13 when the iPhone is online in Muse; a later nightly run can finalize this day.",
+        "db_raw_untrusted": {
+          "basal_kcal": 1836.03,
+          "active_kcal": 259.7,
+          "total_kcal": 2095.73,
+          "steps": 2683
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true,
+      "notes": "Created by nightly-health-tracker-refresh 2026-11-14: no 2026-11-13 entry existed in nutrition-log.json, day_facts.py returned no stored record, and NUTRITION-LOG.md has no 2026-11-13 section - totals are logged totals (0), NOT an intake claim. Burn is PRELIMINARY because the iPhone backfill failed (offline); the server copy (2,683 steps / 259.70 active + 1,836.03 basal = 2,095.73 / 14 exercise min, 4 missing intervals 14:30-15:00, 15:00-15:30, 20:30-21:00, 23:30-24:00) is quarantined, not quoted as the day's burn or deficit."
+    },
+    {
+      "date": "2026-11-14",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [],
+      "totals": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0.0
+      },
+      "burn": {
+        "steps": 3239,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 1780.39,
+        "raw_total_kcal": 1975.13,
+        "total_kcal": null,
+        "exercise_min": 23,
+        "distance_m": 2617.74,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-15 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-14 when the iPhone is online in Muse; a later nightly run can finalize this day.",
+        "db_raw_untrusted": {
+          "basal_kcal": 1780.39,
+          "active_kcal": 194.75,
+          "total_kcal": 1975.13,
+          "steps": 3239
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true,
+      "notes": "Created by nightly-health-tracker-refresh 2026-11-15: no 2026-11-14 entry existed in nutrition-log.json, day_facts.py returned no stored record, and NUTRITION-LOG.md has no 2026-11-14 section - totals are logged totals (0), NOT an intake claim. Burn is PRELIMINARY because the iPhone backfill failed (offline); the server copy (3,239 steps / 194.75 active + 1,780.39 basal = 1,975.13 / 23 exercise min, 4 missing intervals 13:00-13:30, 19:00-19:30, 23:00-23:30, 23:30-24:00) is quarantined, not quoted as the day's burn or deficit."
+    },
+    {
+      "date": "2026-11-15",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "L\u00e9a French Cafe \u2014 Le Louvre (turkey croissant) + Cafe au lait 16 oz, Lavender syrup",
+          "calories": 600,
+          "protein_g": 28,
+          "carbs_g": null,
+          "fat_g": null,
+          "estimated": true
+        }
+      ],
+      "totals": {
+        "calories": 600,
+        "protein_g": 28,
+        "carbs_g": null,
+        "fat_g": null
+      },
+      "burn": {
+        "steps": 7107,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 1743.19,
+        "raw_total_kcal": 2210.44,
+        "total_kcal": null,
+        "exercise_min": 44,
+        "distance_m": 5691.91,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-16 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-15 when the iPhone is online in Muse; a later nightly run can finalize this day.",
+        "db_raw_untrusted": {
+          "basal_kcal": 1743.19,
+          "active_kcal": 467.25,
+          "total_kcal": 2210.44,
+          "steps": 7107
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true,
+      "notes": "Created by nightly-health-tracker-refresh 2026-11-16: no 2026-11-15 entry existed in nutrition-log.json and day_facts.py returned no stored record. Intake carried from NUTRITION-LOG.md 2026-11-15 section: L\u00e9a Le Louvre + 16 oz cafe au lait lavender, ~600 kcal / ~28g protein estimated, pickup confirmed by him (Check #00157, $16.26 on Amex Platinum ending 2001); carbs/fat not estimated in the source, left null. Burn is PRELIMINARY because the iPhone backfill failed (offline); the server copy (7,107 steps / 467.25 active + 1,743.19 basal = 2,210.44 / 44 exercise min, 7 missing intervals per status check) is quarantined, not quoted as the day's burn or deficit."
+    },
+    {
+      "date": "2026-11-16",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [],
+      "totals": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0.0
+      },
+      "burn": {
+        "steps": 3123,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 1480.88,
+        "raw_total_kcal": 1998.84,
+        "total_kcal": null,
+        "exercise_min": 63,
+        "distance_m": 2435.61,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-17 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-16 when the iPhone is online in Muse; a later nightly run can finalize this day.",
+        "db_raw_untrusted": {
+          "basal_kcal": 1480.88,
+          "active_kcal": 517.96,
+          "total_kcal": 1998.84,
+          "steps": 3123
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true,
+      "notes": "Created by nightly-health-tracker-refresh 2026-11-17: no 2026-11-16 entry existed in nutrition-log.json, day_facts.py returned no stored record, and NUTRITION-LOG.md has no 2026-11-16 section - totals are logged totals (0), NOT an intake claim. Burn is PRELIMINARY because the iPhone backfill failed (offline); the server copy (3,123 steps / 517.96 active + 1,480.88 basal = 1,998.84 / 63 exercise min, 10 missing intervals 01:00-01:30, 01:30-02:00, 02:00-02:30, 13:00-13:30, 16:00-16:30, 20:30-21:00, 21:00-21:30, 21:30-22:00, 23:00-23:30, 23:30-24:00) is quarantined, not quoted as the day's burn or deficit."
+    },
+    {
+      "date": "2026-11-17",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "L\u00e9a French Cafe \u2014 Le Louvre (turkey croissant) + Cafe au lait 16 oz, Lavender",
+          "calories": 600,
+          "protein_g": 28,
+          "carbs_g": null,
+          "fat_g": null,
+          "estimated": true
+        }
+      ],
+      "totals": {
+        "calories": 600,
+        "protein_g": 28,
+        "carbs_g": null,
+        "fat_g": null
+      },
+      "burn": {
+        "steps": 7422,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 1804.09,
+        "raw_total_kcal": 2218.65,
+        "total_kcal": null,
+        "exercise_min": 33,
+        "distance_m": 5747.35,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-18 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-17 when the iPhone is online in Muse; a later nightly run can finalize this day.",
+        "db_raw_untrusted": {
+          "basal_kcal": 1804.09,
+          "active_kcal": 414.56,
+          "total_kcal": 2218.65,
+          "steps": 7422
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true,
+      "notes": "Created by nightly-health-tracker-refresh 2026-11-18: no 2026-11-17 entry existed in nutrition-log.json and day_facts.py returned no stored record. Intake carried from NUTRITION-LOG.md 2026-11-17 section: L\u00e9a Le Louvre + Cafe au lait 16 oz lavender, ~600 kcal / ~28g protein estimated (order placed 13:20, Check #00119, $16.26 on Amex Platinum ending 2001; consumption implied by the pickup window, not separately confirmed - estimate flagged); carbs/fat not estimated in the source, left null. Burn is PRELIMINARY because the iPhone backfill failed (offline); the server copy (7,422 steps / 414.56 active + 1,804.09 basal = 2,218.65 / 33 exercise min, 6 missing intervals 14:00-14:30, 14:30-15:00, 15:30-16:00, 16:00-16:30, 17:00-17:30, 23:00-23:30 per status check) is quarantined, not quoted as the day's burn or deficit."
+    },
+    {
+      "date": "2026-11-18",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Magic Spoon Cocoa cereal, 76 g (weighed, his report)",
+          "calories": 287,
+          "protein_g": 27,
+          "carbs_g": null,
+          "fat_g": null,
+          "estimated": true
+        },
+        {
+          "name": "Fairlife milk 0% (fat-free), 330 g (weighed, his report)",
+          "calories": 110,
+          "protein_g": 18,
+          "carbs_g": null,
+          "fat_g": null,
+          "estimated": true
+        },
+        {
+          "name": "David protein bar, chocolate chip cookie dough",
+          "calories": 150,
+          "protein_g": 28,
+          "carbs_g": null,
+          "fat_g": null,
+          "estimated": false
+        },
+        {
+          "name": "Chipotle bowl, locked template (double chicken), ordered 13:49, conf 187-7A2, Oak Park; eaten per his 20:58 report",
+          "calories": 865,
+          "protein_g": 75,
+          "carbs_g": null,
+          "fat_g": null,
+          "estimated": false
+        },
+        {
+          "name": "Clam chowder soup (his 20:58 report; portion/source unstated, estimated)",
+          "calories": 300,
+          "protein_g": 12,
+          "carbs_g": null,
+          "fat_g": null,
+          "estimated": true
+        },
+        {
+          "name": "Diet Coke (his 20:58 report)",
+          "calories": 0,
+          "protein_g": 0,
+          "carbs_g": 0,
+          "fat_g": 0,
+          "estimated": false
+        }
+      ],
+      "totals": {
+        "calories": 1712,
+        "protein_g": 160,
+        "carbs_g": null,
+        "fat_g": null
+      },
+      "burn": {
+        "steps": 8129,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 1858.76,
+        "raw_total_kcal": 2489.96,
+        "total_kcal": null,
+        "exercise_min": 66,
+        "distance_m": 6438.95,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-19 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-18 when the iPhone is online in Muse; a later nightly run can finalize this day.",
+        "db_raw_untrusted": {
+          "basal_kcal": 1858.76,
+          "active_kcal": 631.21,
+          "total_kcal": 2489.96,
+          "steps": 8129
+        }
+      },
+      "deficit_kcal": null,
+      "day_provisional": true,
+      "notes": "Intraday entry logged by main agent from his 14:17 report 2026-11-18 (nutrition tracking restarted today at his order after a lapse; check-in crons at 13:00 and 20:15 daily). Cereal scaled from template 140 kcal / 13g P per 37 g serving to 76 g; Fairlife 0% scaled from 80 kcal / 13g P per 240 g to 330 g; David bar at his stated 150 kcal / 28g P. Burn pending nightly HealthKit sync. Evening report 20:58 added Chipotle bowl (865/75P template), clam chowder ~300/~12P estimated, Diet Coke 0. Day totals ~1,712 kcal / ~160g P; ~40g protein short of the 200g floor. Nightly 2026-11-19: burn is PRELIMINARY because the iPhone backfill failed (offline); the server copy (8,129 steps / 631.21 active + 1,858.76 basal = 2,489.96 / 66 exercise min, 5 missing intervals 13:30-14:00, 15:30-16:00, 16:30-17:00, 22:30-23:00, 23:00-23:30 per status check) is quarantined, not quoted as the day's burn or deficit. Intake stays 1,712 kcal / 160g protein as logged.",
+      "deficit_pct_bw_per_week": null
+    },
+    {
+      "date": "2026-11-19",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [],
+      "totals": {
+        "calories": 0,
+        "protein_g": 0,
+        "carbs_g": 0,
+        "fat_g": 0.0
+      },
+      "burn": {
+        "steps": 5362,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 1925.16,
+        "raw_total_kcal": 2272.13,
+        "total_kcal": null,
+        "exercise_min": 8,
+        "distance_m": 4149.8,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-20 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-19 when the iPhone is online in Muse; a later nightly run can finalize this day.",
+        "db_raw_untrusted": {
+          "basal_kcal": 1925.16,
+          "active_kcal": 346.97,
+          "total_kcal": 2272.13,
+          "steps": 5362
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true,
+      "notes": "Created by nightly-health-tracker-refresh 2026-11-20: no 2026-11-19 entry existed in nutrition-log.json, day_facts.py returned no stored record, and NUTRITION-LOG.md has no 2026-11-19 section - totals are logged totals (0), NOT an intake claim. Nutrition check-in state for 2026-11-19 shows midday and night check-ins unanswered. Burn is PRELIMINARY because the iPhone backfill failed (offline); the server copy (5,362 steps / 346.97 active + 1,925.16 basal = 2,272.13 / 8 exercise min, 4 missing intervals 16:00-16:30, 16:30-17:00, 22:30-23:00, 23:00-23:30 per status check) is quarantined, not quoted as the day's burn or deficit."
+    },
+    {
+      "date": "2026-11-20",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200,
+        "carbs_g": 140,
+        "fat_g": 68
+      },
+      "foods": [
+        {
+          "name": "Magic Spoon Cocoa cereal, 76 g (weighed, his report)",
+          "calories": 287,
+          "protein_g": 27,
+          "carbs_g": null,
+          "fat_g": null,
+          "estimated": true
+        },
+        {
+          "name": "Fairlife milk 0% (fat-free), 347 g (weighed, his report)",
+          "calories": 116,
+          "protein_g": 19,
+          "carbs_g": null,
+          "fat_g": null,
+          "estimated": true
+        }
+      ],
+      "totals": {
+        "calories": 403,
+        "protein_g": 46,
+        "carbs_g": null,
+        "fat_g": null
+      },
+      "notes": "First food of the day, reported 14:29 CT on a voice call after waking ~13:28. Scaled from templates: cereal 140 kcal/13g P per 37 g; Fairlife 0% 80 kcal/13g P per 240 g. Midday check-in answered by this report. Nightly 2026-11-21: burn is PRELIMINARY because the iPhone backfill failed (offline); the server copy (2,892 steps / 254.03 active + 1,905.94 basal = 2,159.96 / 15 exercise min, 3 missing intervals 15:30-16:00, 16:30-17:00, 22:00-22:30 per status check) is quarantined, not quoted as the day's burn or deficit. Intake stays at the logged 403 kcal / 46g protein (midday report only; night check-in unanswered) - logged totals, NOT a full-day intake claim.",
+      "burn": {
+        "steps": 2892,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 1905.94,
+        "raw_total_kcal": 2159.96,
+        "total_kcal": null,
+        "exercise_min": 15,
+        "distance_m": 2569.63,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-21 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server-copy raw values quarantined in db_raw_untrusted. Retry plan: run health.backfill for 2026-11-20 when the iPhone is online in Muse; a later nightly run can finalize this day.",
+        "db_raw_untrusted": {
+          "basal_kcal": 1905.94,
+          "active_kcal": 254.03,
+          "total_kcal": 2159.96,
+          "steps": 2892
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true
+    },
+    {
+      "date": "2026-11-21",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200
+      },
+      "foods": [
+        {
+          "name": "Fairlife milk 0% 600 g (weighed, his report)",
+          "calories": 200,
+          "protein_g": 32.5,
+          "estimated": true
+        },
+        {
+          "name": "Magic Spoon Cocoa 125 g (75 g + 50 g, his report)",
+          "calories": 473,
+          "protein_g": 44,
+          "estimated": true
+        },
+        {
+          "name": "Sweetgreen plate (his numbers: 900 kcal / 40 g P)",
+          "calories": 900,
+          "protein_g": 40,
+          "estimated": true
+        },
+        {
+          "name": "Wendy's Spicy Nuggets 10 pc (03:00 run, his order)",
+          "calories": 470,
+          "protein_g": 27,
+          "estimated": true
+        },
+        {
+          "name": "Wendy's Diet Coke, medium",
+          "calories": 0,
+          "protein_g": 0,
+          "estimated": false
+        },
+        {
+          "name": "Wendy's Dave's Double (logged at his explicit order 03:13)",
+          "calories": 860,
+          "protein_g": 49,
+          "estimated": true
+        }
+      ],
+      "totals": {
+        "calories": 2903,
+        "protein_g": 192.5
+      },
+      "burn": {
+        "steps": 3862,
+        "burn_total": 1830.17,
+        "projected": true,
+        "burn_note": "PRELIMINARY - nightly backfill failed (iPhone offline); partial server copy, 8 intervals missing. Deficit not valid until backfill lands."
+      },
+      "notes": "Whole day reported by him on the 03:01-03:13 voice call driving home from Madeon; answers both Nov 21 check-ins late. Wendy's items eaten ~03:10 Nov 22 but belong to the Nov 21 day per his report framing."
+    },
+    {
+      "date": "2026-11-22",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200
+      },
+      "foods": [
+        {
+          "name": "Magic Spoon Cocoa 80 g",
+          "calories": 303,
+          "protein_g": 28,
+          "estimated": true
+        },
+        {
+          "name": "Fairlife milk 0% 300 g",
+          "calories": 100,
+          "protein_g": 16,
+          "estimated": true
+        },
+        {
+          "name": "Thai basil ground meat + tofu stir-fry (full bowl, work meal, photo)",
+          "time": "~21:00",
+          "calories": 600,
+          "protein_g": 47,
+          "estimated": true,
+          "note": "His photo + report 21:02: ate all of the stir-fry bowl. Estimate anchored to the 2026-10-02 Thai basil chicken+tofu full-order log (1000/55 incl. full rice), rice backed out."
+        },
+        {
+          "name": "White rice, ~30% of side mound (photo)",
+          "time": "~21:00",
+          "calories": 120,
+          "protein_g": 2,
+          "estimated": true,
+          "note": "His report: only 30% of the rice eaten."
+        }
+      ],
+      "totals": {
+        "calories": 1123,
+        "protein_g": 93
+      },
+      "notes": "Midday check-in answered 15:19 CT. Both items weighed, his report. Night check-in answered 21:02 CT: Thai basil stir-fry (all) + 30% of the rice at work.",
+      "burn": {
+        "steps": 10680,
+        "burn_total": 2217.66,
+        "projected": true,
+        "burn_note": "PRELIMINARY - nightly backfill failed (iPhone offline); partial server copy, 4 intervals missing. Deficit not valid until backfill lands."
+      }
+    },
+    {
+      "date": "2026-11-27",
+      "targets": {
+        "calories": 2000,
+        "protein_g": 200
+      },
+      "foods": [
+        {
+          "name": "Fairlife Core Power Elite shake",
+          "calories": 230,
+          "protein_g": 42,
+          "estimated": false,
+          "note": "His report 17:03 CT: '1 Fairlife' \u2014 logged as the Core Power Elite template; correct if it was the milk."
+        },
+        {
+          "name": "David protein bar",
+          "calories": 150,
+          "protein_g": 28,
+          "estimated": false,
+          "note": "His report 17:03 CT."
+        }
+      ],
+      "totals": {
+        "calories": 380,
+        "protein_g": 70
+      },
+      "notes": "Midday check-in answered 17:03 CT while at the gym. Chipotle planned later, not yet eaten/logged. Nightly 2026-11-28: burn is PRELIMINARY because the iPhone backfill failed (offline); server-copy burn is quarantined, not quoted as the day's burn or deficit. Logged intake stays 380 kcal / 70g protein from the 17:03 CT midday report only (Chipotle was planned, not logged) - logged totals, NOT a verified full-day intake.",
+      "burn": {
+        "steps": 6697,
+        "steps_source": "healthkit-server-synced (stale - backfill failed)",
+        "active_kcal": null,
+        "basal_kcal": null,
+        "raw_basal_kcal": 2002.33,
+        "raw_total_kcal": 3204.85,
+        "total_kcal": null,
+        "exercise_min": 127,
+        "distance_m": 5218.5,
+        "sessions": [],
+        "projected": true,
+        "estimated": true,
+        "intraday": false,
+        "complete": false,
+        "burn_note": "PRELIMINARY - backfill failed 2026-11-28 (iPhone offline, node_live_connection_required); burn kept unfinalized per the backfill-failure fallback - no assumed/projection numbers written and no deficit computed. Server copy reads complete (48/48 intervals, 0 missing) with raw values quarantined in db_raw_untrusted: 6,697 steps / 1,202.52 active + 2,002.33 basal = 3,204.85 total. Retry plan: run health.backfill for 2026-11-27 when the iPhone is online in Muse; a later nightly run can finalize this day.",
+        "db_raw_untrusted": {
+          "basal_kcal": 2002.33,
+          "active_kcal": 1202.52,
+          "total_kcal": 3204.85,
+          "steps": 6697
+        }
+      },
+      "deficit_kcal": null,
+      "deficit_pct_bw_per_week": null,
+      "day_provisional": true
+    }
+  ]
+}
