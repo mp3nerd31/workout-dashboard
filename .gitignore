@@ -1,0 +1,11 @@
+node_modules/
+.bun-cache/
+.harness/
+.space-build/
+.space-build-cvm/
+audits/
+client/dist/
+client/dist-cvm/
+server/dist/
+.env
+.env.*

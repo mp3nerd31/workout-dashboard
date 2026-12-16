@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="color-scheme" content="light dark" />
+    <!-- Empty inline icon: stops the browser fetching /favicon.ico, which
+         lives outside the space's routes and fails auth. -->
+    <link rel="icon" href="data:," />
+    <title>Workout Dashboard</title>
+    <style>
+      /* Boot-guard recovery panel (see the inline script at the end of body).
+         Inline because it must render even when the app bundle never loads. */
+      #workout-boot-recovery {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 14px;
+        padding: 24px;
+        text-align: center;
+        background: #101012;
+        color: #f2efe8;
+        font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      }
+      #workout-boot-recovery h1 { font-size: 20px; font-weight: 650; margin: 0; }
+      #workout-boot-recovery p { font-size: 15px; line-height: 1.5; margin: 0; max-width: 34rem; color: #c9c5bb; }
+      #workout-boot-recovery button {
+        margin-top: 6px;
+        padding: 12px 20px;
+        border: 0;
+        border-radius: 6px;
+        background: #c9a45e;
+        color: #17130a;
+        font-size: 15px;
+        font-weight: 650;
+        cursor: pointer;
+      }
+      @media (prefers-color-scheme: light) {
+        #workout-boot-recovery { background: #f6f3ec; color: #1c1a16; }
+        #workout-boot-recovery p { color: #55524b; }
+      }
+    </style>
+    <script src="./src/main.tsx" type="module"></script>
+  </head>
+  <body>
+    <div
+      data-generated-space-root=""
+      data-generated-space-slug="workout-dashboard"
+    ></div>
+    <script>
+      // Boot guard. This build ships no service worker, but older builds
+      // registered one that serves the app shell cache-first: a browser still
+      // holding it can be stranded on a stale bundle that never comes up, and
+      // the bundle's own cleanup never gets a chance to run. This inline
+      // script runs before the bundle, so it can break that trap: when a
+      // legacy worker still controls the page, retire it and reload once.
+      // Workout drafts live in localStorage and are never touched here. If
+      // the bundle still does not mount, show a recovery panel with the same
+      // purge as a button instead of leaving a blank page.
+      (function () {
+        var PURGE_KEY = "workout-dashboard:boot-purge:v1";
+        function purgeStaleShell() {
+          var jobs = [];
+          if ("serviceWorker" in navigator) {
+            jobs.push(navigator.serviceWorker.getRegistrations().then(function (registrations) {
+              return Promise.all(registrations.filter(function (registration) {
+                // Only this dashboard's workers: the one controlling this page
+                // (its scope covers the URL) or any registered under its path.
+                return window.location.href.indexOf(registration.scope) === 0
+                  || registration.scope.indexOf("workout-dashboard") !== -1;
+              }).map(function (registration) {
+                return registration.unregister().catch(function () { return false; });
+              }));
+            }).catch(function () { return undefined; }));
+          }
+          if ("caches" in window) {
+            jobs.push(window.caches.keys().then(function (names) {
+              return Promise.all(names.filter(function (name) {
+                return name.indexOf("workout-dashboard-shell-") === 0;
+              }).map(function (name) {
+                return window.caches.delete(name).catch(function () { return false; });
+              }));
+            }).catch(function () { return undefined; }));
+          }
+          return Promise.all(jobs);
+        }
+        var alreadyPurged = false;
+        try { alreadyPurged = window.sessionStorage.getItem(PURGE_KEY) === "1"; } catch (error) { alreadyPurged = false; }
+        if ("serviceWorker" in navigator && navigator.serviceWorker.controller && !alreadyPurged) {
+          try { window.sessionStorage.setItem(PURGE_KEY, "1"); } catch (error) { /* guard is best-effort */ }
+          purgeStaleShell().then(function () { window.location.reload(); });
+          return;
+        }
+        window.__workoutBootTimer = window.setTimeout(function () {
+          if (window.__workoutDashboardBooted) return;
+          var root = document.querySelector("[data-generated-space-root]");
+          if (!root || root.childElementCount > 0) return;
+          if (document.getElementById("workout-boot-recovery")) return;
+          var panel = document.createElement("main");
+          panel.id = "workout-boot-recovery";
+          panel.setAttribute("role", "alert");
+          var heading = document.createElement("h1");
+          heading.textContent = "The dashboard did not load.";
+          var copy = document.createElement("p");
+          copy.textContent = "This browser is holding a stale cached copy of the app. Clearing that cache reloads the current version. Your workout data and any unsynced drafts on this device stay exactly as they are.";
+          var button = document.createElement("button");
+          button.type = "button";
+          button.textContent = "Clear cached app and reload";
+          button.addEventListener("click", function () {
+            try { window.sessionStorage.removeItem(PURGE_KEY); } catch (error) { /* ignore */ }
+            purgeStaleShell().then(function () { window.location.reload(); });
+          });
+          panel.appendChild(heading);
+          panel.appendChild(copy);
+          panel.appendChild(button);
+          document.body.appendChild(panel);
+        }, 12000);
+      })();
+    </script>
+  </body>
+</html>

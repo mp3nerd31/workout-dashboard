@@ -1,0 +1,90 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1790383286492,
+      "tag": "0001_initial",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1790383286492,
+      "tag": "0002_workout_dashboard_state",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1790393469098,
+      "tag": "0003_add_day_notes",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "6",
+      "when": 1790410616281,
+      "tag": "0004_add_exercise_notes",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "6",
+      "when": 1790410841899,
+      "tag": "0005_add_body_weight_log",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "6",
+      "when": 1790619047901,
+      "tag": "0006_add_training_phase",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "6",
+      "when": 1791054862691,
+      "tag": "0007_add_session_client_revision",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "6",
+      "when": 1792201172567,
+      "tag": "0008_add_cardio_protocol_tables",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "6",
+      "when": 1793577600000,
+      "tag": "0009_add_session_client_uuid",
+      "breakpoints": true
+    },
+    {
+      "idx": 9,
+      "version": "6",
+      "when": 1793577601000,
+      "tag": "0010_add_weekly_day_overrides",
+      "breakpoints": true
+    },
+    {
+      "idx": 10,
+      "version": "6",
+      "when": 1793577602000,
+      "tag": "0011_seed_cardio_baseline_week",
+      "breakpoints": true
+    },
+    {
+      "idx": 11,
+      "version": "6",
+      "when": 1793577603000,
+      "tag": "0012_drop_unused_entries",
+      "breakpoints": true
+    }
+  ]
+}
