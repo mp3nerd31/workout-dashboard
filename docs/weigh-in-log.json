@@ -293,6 +293,15 @@
    "protocol": false,
    "source": "HealthKit sync detected 2026-12-15 12:36 CT (92.17 kg)",
    "note": "Reading time and morning-protocol status not established from the sync record, so flagged non-protocol. -0.8 lb vs Dec 14 afternoon 204.0/22.6%."
+  },
+  {
+   "date": "2026-12-16",
+   "weight_lb": 202.2,
+   "weight_kg": 91.716,
+   "body_fat_pct": 22.2,
+   "protocol": false,
+   "source": "HealthKit server copy detected 2026-12-17 00:36 CT",
+   "note": "Reading time and morning-protocol status not established from the sync record, so flagged non-protocol. -1.0 lb vs Dec 15 203.2/22.4%."
   }
  ]
 }

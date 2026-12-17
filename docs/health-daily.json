@@ -1093,7 +1093,7 @@
       "hrv_ms_avg": 42.61,
       "sleep_hours": null,
       "preliminary": true,
-      "sync_note": "BACKFILL FAILED 2026-12-10 ~00:00 CST - TWELFTH consecutive night: device.invoke health.backfill returned node_live_connection_required (iPhone 18 Pro Max a5181fed-1efe-4f2d-b43e-51126b16ee98 offline in device.list, last seen 2026-12-10T05:40:03Z = 23:40:03 CST Dec 9) - no completion handoff, so these are the HealthKit SERVER copy, NOT verified backfill data. Server copy reads coverage complete=true, 48/48 intervals, record_count 48. No HealthKit sleep session synced for the night ending 2026-12-09 morning (sessions query 2026-12-07..2026-12-09 coverage complete, 0 records), so sleep_hours is null, not zero - no sleep session has synced for any night ending Nov 27 through Dec 9 (13 nights). No manual phone reading for Dec 9 and no nutrition-log entry exists for 2026-12-09 (no intake logged; nutrition moved to GPT Dec 1), so no burn/deficit was written to nutrition-log and no assumed-typical numbers were written. Day stays PRELIMINARY pending a successful backfill. Retry: backfill when the iPhone is online in Muse (open Muse on the iPhone); a later nightly run can finalize Dec 8-9. UPDATE 2026-12-12 ~00:00 CST: server copy moved after the original run (was 11384 steps / 3299.47 burn_total; now 12268 steps / 3364.56 burn_total, coverage complete=true, 48/48 intervals). Still PRELIMINARY - no successful backfill yet; sleep still null."
+      "sync_note": "BACKFILL FAILED 2026-12-10 ~00:00 CST - TWELFTH consecutive night: device.invoke health.backfill returned node_live_connection_required (iPhone 18 Pro Max a5181fed-1efe-4f2d-b43e-51126b16ee98 offline in device.list, last seen 2026-12-10T05:40:03Z = 23:40:03 CST Dec 9) - no completion handoff, so these are the HealthKit SERVER copy, NOT verified backfill data. Server copy reads coverage complete=true, 48/48 intervals, record_count 48. No HealthKit sleep session synced for the night ending 2026-12-09 morning (sessions query 2026-12-07..2026-12-09 coverage complete, 0 records), so sleep_hours is null, not zero - no sleep session has synced for any night ending Nov 27 through Dec 9 (13 nights). No manual phone reading for Dec 9 and no nutrition-log entry exists for 2026-12-09 (no intake logged; nutrition moved to GPT Dec 1), so no burn/deficit was written to nutrition-log and no assumed-typical numbers were written. Day stays PRELIMINARY pending a successful backfill. Retry: backfill when the iPhone is online in Muse (open Muse on the iPhone); a later nightly run can finalize Dec 8-9. UPDATE 2026-12-12 ~00:00 CST: server copy moved after the original run (was 11384 steps / 3299.47 burn_total; now 12268 steps / 3364.56 burn_total, coverage complete=true, 48/48 intervals). Still PRELIMINARY - no successful backfill yet; sleep still null. UPDATE 2026-12-17 ~00:00 CST: server copy REGRESSED (now 10495 steps / 41 records vs stored 12268 steps / 48 records) - stored values kept, not downgraded. Still PRELIMINARY, sleep still null."
     },
     "2026-12-10": {
       "date": "2026-12-10",
@@ -1178,18 +1178,33 @@
     },
     "2026-12-15": {
       "date": "2026-12-15",
-      "steps": 11394,
+      "steps": 11533,
       "steps_source": "healthkit-server-synced (stale - backfill failed)",
-      "active_kcal": 1236.2,
-      "basal_kcal": 2226.39,
-      "burn_total": 3462.6,
-      "exercise_min": 108.0,
-      "distance_m": 8902.09,
+      "active_kcal": 1247.62,
+      "basal_kcal": 2278.23,
+      "burn_total": 3525.84,
+      "exercise_min": 111.0,
+      "distance_m": 9022.63,
       "resting_hr_avg": 66.0,
       "hrv_ms_avg": 47.77,
       "sleep_hours": null,
       "preliminary": true,
-      "sync_note": "BACKFILL FAILED 2026-12-16 ~00:00 CST - EIGHTEENTH consecutive night: device.invoke health.backfill returned node_live_connection_required (iPhone 18 Pro Max a5181fed-1efe-4f2d-b43e-51126b16ee98 offline in device.list, last seen 2026-12-16T05:40:11Z = 23:40:11 CST Dec 15) - no completion handoff, so these are the HealthKit SERVER copy, NOT verified backfill data. Server copy coverage complete=true, 48/48 intervals, record_count 48. No HealthKit sleep session synced for the night ending 2026-12-15 morning (sessions query 2026-12-14..2026-12-15 coverage complete, 0 records; wider 2026-12-07..2026-12-15 also 0), so sleep_hours is null, not zero. Body-mass sample in server copy: 92.17 kg / 203.2 lb, 22.4% body fat - matches his Dec 15 weigh-in. No manual phone reading for Dec 15 and no nutrition-log entry exists for 2026-12-15 (no intake logged; nutrition moved to GPT Dec 1), so no burn/deficit was written to nutrition-log and no assumed-typical numbers were written. Day stays PRELIMINARY pending a successful backfill. Retry: open Muse on the iPhone so it is online, then backfill; a later nightly run can finalize Dec 8-15."
+      "sync_note": "BACKFILL FAILED 2026-12-16 ~00:00 CST - EIGHTEENTH consecutive night: device.invoke health.backfill returned node_live_connection_required (iPhone 18 Pro Max a5181fed-1efe-4f2d-b43e-51126b16ee98 offline in device.list, last seen 2026-12-16T05:40:11Z = 23:40:11 CST Dec 15) - no completion handoff, so these are the HealthKit SERVER copy, NOT verified backfill data. Server copy coverage complete=true, 48/48 intervals, record_count 48. No HealthKit sleep session synced for the night ending 2026-12-15 morning (sessions query 2026-12-14..2026-12-15 coverage complete, 0 records; wider 2026-12-07..2026-12-15 also 0), so sleep_hours is null, not zero. Body-mass sample in server copy: 92.17 kg / 203.2 lb, 22.4% body fat - matches his Dec 15 weigh-in. No manual phone reading for Dec 15 and no nutrition-log entry exists for 2026-12-15 (no intake logged; nutrition moved to GPT Dec 1), so no burn/deficit was written to nutrition-log and no assumed-typical numbers were written. Day stays PRELIMINARY pending a successful backfill. Retry: open Muse on the iPhone so it is online, then backfill; a later nightly run can finalize Dec 8-15. UPDATE 2026-12-17 ~00:00 CST: server copy moved (was 11394 steps / 3462.6 burn_total / 108 exercise min; now 11533 steps / 3525.84 burn_total / 111 exercise min, coverage complete=true, 48/48 intervals). Still PRELIMINARY - backfill failed again Dec 17 (19th consecutive night, iPhone offline); sleep still null."
+    },
+    "2026-12-16": {
+      "date": "2026-12-16",
+      "steps": 10040,
+      "steps_source": "healthkit-server-synced (stale - backfill failed)",
+      "active_kcal": 810.1,
+      "basal_kcal": 2151.47,
+      "burn_total": 2961.57,
+      "exercise_min": 73.0,
+      "distance_m": 7884.98,
+      "resting_hr_avg": 67.0,
+      "hrv_ms_avg": 42.02,
+      "sleep_hours": null,
+      "preliminary": true,
+      "sync_note": "BACKFILL FAILED 2026-12-17 ~00:00 CST - NINETEENTH consecutive night: device.invoke health.backfill returned node_live_connection_required (iPhone 18 Pro Max a5181fed-1efe-4f2d-b43e-51126b16ee98 offline in device.list, last seen 2026-12-17T05:41:50Z = 23:41:50 CST Dec 16) - no completion handoff, so these are the HealthKit SERVER copy, NOT verified backfill data. Server copy coverage complete=true, 48/48 intervals, record_count 48. No HealthKit sleep session synced for the night ending 2026-12-16 morning (sessions query 2026-12-15..2026-12-16 coverage complete, 0 records; wider 2026-12-07..2026-12-16 also 0), so sleep_hours is null, not zero. Body-mass sample in server copy: 91.716 kg / 202.2 lb, 22.2% body fat. No manual phone reading for Dec 16 and no nutrition-log entry exists for 2026-12-16 (no intake logged; nutrition moved to GPT Dec 1), so no burn/deficit was written to nutrition-log and no assumed-typical numbers were written. Day stays PRELIMINARY pending a successful backfill. Retry: open Muse on the iPhone so it is online, then backfill; a later nightly run can finalize Dec 8-16."
     }
   }
 }
