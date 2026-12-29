@@ -1370,6 +1370,21 @@
    "sleep_hours": null,
    "preliminary": true,
    "sync_note": "BACKFILL FAILED 2026-12-28 ~00:00 CST - THIRTIETH consecutive night: device.invoke health.backfill returned node_live_connection_required (iPhone 18 Pro Max a5181fed-1efe-4f2d-b43e-51126b16ee98 offline in device.list, last seen 2026-12-27T20:27:54Z = 14:27:54 CST Dec 27) - no completion handoff. HealthKit SERVER copy has NO record at all for 2026-12-27 (metrics query 2026-12-27 returned 0 records; coverage complete=false, warning Dec 27 not synced; metrics query 2026-12-25..2026-12-27 also 0 records, so Dec 25-26 have not trickled in either; daily-metrics latest_datetime 2026-12-25 05:30 UTC = 23:30 CST Dec 24). Sleep sessions query 2026-12-26..2026-12-27 returned 0 records, so sleep_hours is null, not zero. All Dec 27 metrics are null, not zero and not assumed-typical. No manual phone reading for Dec 27 and no nutrition-log entry exists for 2026-12-27 (no intake logged; nutrition moved to GPT Dec 1), so no burn/deficit was written to nutrition-log. Day stays PRELIMINARY pending a successful backfill. Retry: open Muse on the iPhone so it is online, then backfill; a later nightly run can finalize Dec 8-27."
+  },
+  "2026-12-28": {
+   "date": "2026-12-28",
+   "steps": null,
+   "steps_source": "healthkit-server-synced (stale - backfill failed, no record)",
+   "active_kcal": null,
+   "basal_kcal": null,
+   "burn_total": null,
+   "exercise_min": null,
+   "distance_m": null,
+   "resting_hr_avg": null,
+   "hrv_ms_avg": null,
+   "sleep_hours": null,
+   "preliminary": true,
+   "sync_note": "BACKFILL FAILED 2026-12-29 ~00:00 CST - THIRTY-FIRST consecutive night: device.invoke health.backfill returned node_live_connection_required (iPhone 18 Pro Max a5181fed-1efe-4f2d-b43e-51126b16ee98 offline in device.list, last seen 2026-12-27T20:27:54Z = 14:27:54 CST Dec 27) - no completion handoff. HealthKit SERVER copy has NO record at all for 2026-12-28 (metrics query 2026-12-28 returned 0 records; coverage complete=false, warning Dec 28 not synced; metrics query 2026-12-25..2026-12-28 also 0 records, so Dec 25-27 have not trickled in either; daily-metrics latest_datetime 2026-12-25 05:30 UTC = 23:30 CST Dec 24). Sleep sessions query 2026-12-27..2026-12-28 returned 0 records, so sleep_hours is null, not zero. All Dec 28 metrics are null, not zero and not assumed-typical. No manual phone reading for Dec 28 and no nutrition-log entry exists for 2026-12-28 (no intake logged; nutrition moved to GPT Dec 1), so no burn/deficit was written to nutrition-log. Day stays PRELIMINARY pending a successful backfill. Retry: open Muse on the iPhone so it is online, then backfill; a later nightly run can finalize Dec 8-28."
   }
  }
 }
